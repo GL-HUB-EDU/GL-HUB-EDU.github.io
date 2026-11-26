@@ -515,6 +515,21 @@ def('mat', [1, 2], function(r, lv){
   return {q: '코팅하지 않은 굴절률 ' + n2 + ' 렌즈(흡수 무시)의 두 면을 모두 지난 빛의 투과율은 약?', e: '한 면 반사율 R = ((n − 1)/(n + 1))² ≈ ' + rd(R1 * 100, 1) + '% → 투과율 ≈ (1 − R)² ≈ ' + rd(T, 1) + '%.',
     num: {ans: {v: T, w: '(1 − ' + rd(R1, 3) + ')² ≈ ' + rd(T, 1) + '%.', pos: 1}, mist: [{v: (1 - R1) * 100, w: '한 면만 계산했어요.'}, {v: 100 - R1 * 50, w: '반사를 반만 뺐어요.'}, {v: 100 - 3 * R1 * 100, w: '반사를 세 번 뺐어요.'}], fmt: function(v){ return '약 ' + rd(v, 1) + '%'; }, step: 1}, chk: {k: 'trans2', n: n2, v: T}};
 });
+// 직접 입력용 정보: 정답 수치(정밀값)·표시 소수 자리·단위 앞뒤 글자·방향 선택지·흔한 실수
+var NUMRX = /[+\u2212\-]?\d+(?:\.\d+)?/;
+function splitNum(t){ var m = String(t).match(NUMRX); if (!m) return null; var pre = t.slice(0, m.index), suf = t.slice(m.index + m[0].length);
+  if (/\d|√|\//.test(pre + suf)) return null; return {pre: pre, n: m[0], suf: suf, v: parseFloat(m[0].replace('\u2212', '-'))}; }
+function mkInp(o, at){
+  if (o.num){ var sp = splitNum(at); if (!sp) return null;
+    return {v: o.num.ans.v, disp: sp.v, pre: sp.pre, suf: sp.suf, approx: /약/.test(sp.pre),
+      mist: o.num.mist.filter(function(m){ return isFinite(m.v); }).map(function(m){ return {v: m.v, w: m.w}; })}; }
+  if (o.combo){ var c = o.combo, tp = c.fmt(c.ans.v, '\u00a7'), sp2 = splitNum(c.fmt(c.ans.v, c.ans.dir)); if (!sp2) return null;
+    var parts = tp.split(NUMRX); if (parts.length !== 2) return null;
+    return {v: c.ans.v, disp: sp2.v, pre: parts[0], suf: parts[1], dirs: c.dirs.slice(), dir: c.ans.dir, dw: c.ans.dw || '',
+      mist: c.mist.filter(function(m){ return isFinite(m.v); }).map(function(m){ return {v: m.v, w: m.w}; })}; }
+  if (o.opts){ var sp3 = splitNum(at); if (!sp3 || !/^\s*°?\s*$/.test(sp3.suf) || sp3.pre) return null; return {v: sp3.v, disp: sp3.v, pre: '', suf: sp3.suf, mist: []}; }
+  return null;
+}
 var GLV = {}; Object.keys(G).forEach(function(k){ GLV[k] = G[k].lv; });
 function make(key, seed, want){
   var g = G[key]; if (!g) return null;
@@ -530,10 +545,10 @@ function make(key, seed, want){
     texts.forEach(function(t){ if (uniq[t] || /NaN|Infinity|undefined/.test(t)) bad = true; uniq[t] = 1; });
     if (bad || /NaN|Infinity|undefined/.test(o.q + o.e)) continue;
     var a = -1; opts.forEach(function(x, i){ if (x.c) a = i; }); if (a < 0) continue;
-    return {q: o.q, o: texts, w: opts.map(function(x){ return x.w || FW; }), a: a, e: o.e, d: lv, chk: o.chk, kind: '계산'};
+    return {q: o.q, o: texts, w: opts.map(function(x){ return x.w || FW; }), a: a, e: o.e, d: lv, chk: o.chk, kind: '계산', inp: mkInp(o, texts[a])};
   }
   return null;
 }
-root.TTGEN = {make: make, levels: GLV};
+root.TTGEN = {make: make, levels: GLV, splitNum: splitNum};
 if (typeof module !== 'undefined') module.exports = root.TTGEN;
 })(typeof window !== 'undefined' ? window : globalThis);

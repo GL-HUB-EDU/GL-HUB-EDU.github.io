@@ -178,6 +178,25 @@ a.chip{text-decoration:none;display:inline-block;margin:3px 2px}
 .dstat .note{display:block;font-size:.75em}
 .qbar[hidden],.xtra[hidden]{display:none}
 .chip.dif:not(.on){border-color:#cdd5e2;color:#9aa3b2;background:#f4f5f8;text-decoration:line-through}
+.tag.mast{color:#fff;background:#1b7a43;border-color:#1b7a43;text-decoration:none}
+.mrow{margin:4px 0}
+.inbox{background:#f4f7fc;border:1px solid #d7deea;border-radius:12px;padding:10px;margin:8px 0}
+.inbox[hidden],.ochoice[hidden],.fb[hidden]{display:none}
+.inrow{display:flex;align-items:center;gap:6px;flex-wrap:nowrap}
+.inrow .ans{flex:1 1 auto;min-width:0;font-size:20px;min-height:46px;border:2px solid #9fb0c9;border-radius:10px;padding:6px 10px;font-weight:700}
+.inrow .ans:focus{outline:none;border-color:#2a6fdb}
+.inrow .pm{min-width:46px;min-height:46px;border-radius:10px;border:2px solid #1f3a5f;background:#fff;font-size:20px;font-weight:800;color:#1f3a5f}
+.inrow .pre,.inrow .suf{font-weight:700;color:#1f3a5f;white-space:nowrap}
+.inrow .btn{margin:0;min-height:46px}
+.dirs{margin-bottom:6px}
+.chip.dsel.on{background:#1f3a5f;color:#fff}
+.fb{background:#fff7ef;border-left:5px solid #e07b00;border-radius:10px;padding:6px 10px;margin:8px 0;font-size:.95em}
+.fb p{margin:.35em 0}
+.memo{margin:6px 0}.memo summary{cursor:pointer;color:#1f3a5f;font-weight:700;font-size:.9em}
+.memo textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;border:1px solid #cdd5e2;border-radius:8px;padding:6px;margin-top:4px}
+.mastl{margin-top:6px}
+.inrow .btn.go{flex:0 0 auto;white-space:nowrap;padding:8px 12px}
+.inrow .pm{flex:0 0 auto}
 </style></head><body>
 <header class="top"><div class="in"><span class="ttl">안경광학</span><span class="brand">안경사 족집게 과외</span></div><nav class="tabs"><a href="index.html">홈</a><a href="geo-basics.html">기하 개념도</a><a href="geo.html">기하 핵심</a><a href="geo-quiz.html">기하 문제</a><a href="subjects.html" class=on>전 과목</a><a href="practice.html">유형별 연습</a><a href="mock.html">모의고사</a><a href="wrong.html">오답노트</a><a href="last.html">한 장 요약</a><a href="about.html">출처·안내</a></nav></header>
 <main><h1>안경광학</h1><div class="card"><p class="meta">1교시 시광학이론 · 안광학계·비정시 교정·근용안경·프리즘굴절력·안경배율</p><p>기하광학 공식이 그대로 쓰이는 과목. <a href='geo.html#u-app'>기하 핵심 ⑧ 안경 응용</a>과 함께 보세요.</p></div>
@@ -186,8 +205,73 @@ a.chip{text-decoration:none;display:inline-block;margin:3px 2px}
 <p class="src">출처: 국시원 안경사 출제범위(안경광학: 안광학계·비정시 교정·근용안경·프리즘굴절력·안경배율), 표준 안경광학 공식(자체 정리).</p><h2>예상문제 13개</h2><div data-qs="sopt-01,sopt-02,sopt-03,sopt-04,sopt-05,sopt-06,sopt-07,sopt-08,sopt-09,sopt-10,sopt-11,sopt-12,sopt-51" data-filter></div></main>
 <footer><p>안경사 족집게 과외 · 자체 제작 학습자료(합격 보장 아님). 문제는 모두 새로 만든 예상문제예요. <a href="about.html">출처·안내</a></p></footer>
 <div class="askbar"><form id="askf"><input id="askq" type="text" placeholder="모르는 것 물어보기 (예: 버전스 부호)" aria-label="질문"><button type="submit">Grok</button><button type="button" id="askgpt" class="alt">ChatGPT</button></form></div>
-<script src="tt-data.js?v=c0ac419c"></script><script src="tt-gen.js?v=c0ac419c"></script>
-<script>window.TT={"page": "s-sopt", "bank": {}, "units": {"geo:prop": "빛의 전파·버전스", "geo:refl": "반사·거울", "geo:refr": "굴절·전반사", "geo:prism": "프리즘·분산", "geo:thin": "얇은 렌즈·배율", "geo:comb": "렌즈 합성·두꺼운 렌즈", "geo:stop": "조리개·수차", "geo:app": "안경 응용 계산", "geo:basic": "기본 개념 확인", "law:core": "법규", "sopt:core": "안경광학", "phy:core": "물리광학", "mat:core": "재료학", "anat:core": "해부·생리", "dis:core": "안질환", "refr:core": "굴절검사", "bv:core": "양안시", "cl:core": "CL", "fab:core": "조제가공", "inst:core": "기기", "prac:core": "실기"}, "subjects": {"geo": {"name": "기하광학", "page": "geo.html"}, "law": {"name": "의료관계법규", "page": "s-law.html"}, "sopt": {"name": "안경광학", "page": "s-sopt.html"}, "phy": {"name": "물리광학", "page": "s-phy.html"}, "mat": {"name": "안경재료학", "page": "s-mat.html"}, "anat": {"name": "눈 해부·생리", "page": "s-anat.html"}, "dis": {"name": "안질환", "page": "s-dis.html"}, "refr": {"name": "굴절검사", "page": "s-refr.html"}, "bv": {"name": "시기능이상(양안시)", "page": "s-bv.html"}, "cl": {"name": "콘택트렌즈", "page": "s-cl.html"}, "fab": {"name": "안경 조제·가공", "page": "s-fab.html"}, "inst": {"name": "안광학기기", "page": "s-inst.html"}, "prac": {"name": "실기", "page": "s-prac.html"}}, "exam": {"y": 2026, "m": 12, "d": 19}, "mocks": [{"name": "기하광학 미니 모의고사 20문항 · 18분", "desc": "기하광학만, 실전 속도(문항당 약 53초)", "mix": {"geo": 20}, "min": 18}, {"name": "기하광학 실전 모의고사 40문항 · 36분", "desc": "기하광학 전 단원 무작위", "mix": {"geo": 40}, "min": 36}, {"name": "전 과목 혼합 모의고사 50문항 · 45분", "desc": "모든 과목 섞어서 (기하광학 비중 높게)", "mix": {"geo": 10, "law": 4, "sopt": 4, "phy": 3, "mat": 3, "anat": 4, "dis": 4, "refr": 4, "bv": 3, "cl": 4, "fab": 3, "inst": 2, "prac": 2}, "min": 45}]};</script><script>(function(){
+<script src="tt-data.js?v=d411ac36"></script><script src="tt-gen.js?v=d411ac36"></script>
+<script>window.TT={"page": "s-sopt", "bank": {}, "units": {"geo:prop": "빛의 전파·버전스", "geo:refl": "반사·거울", "geo:refr": "굴절·전반사", "geo:prism": "프리즘·분산", "geo:thin": "얇은 렌즈·배율", "geo:comb": "렌즈 합성·두꺼운 렌즈", "geo:stop": "조리개·수차", "geo:app": "안경 응용 계산", "geo:basic": "기본 개념 확인", "law:core": "법규", "sopt:core": "안경광학", "phy:core": "물리광학", "mat:core": "재료학", "anat:core": "해부·생리", "dis:core": "안질환", "refr:core": "굴절검사", "bv:core": "양안시", "cl:core": "CL", "fab:core": "조제가공", "inst:core": "기기", "prac:core": "실기"}, "subjects": {"geo": {"name": "기하광학", "page": "geo.html"}, "law": {"name": "의료관계법규", "page": "s-law.html"}, "sopt": {"name": "안경광학", "page": "s-sopt.html"}, "phy": {"name": "물리광학", "page": "s-phy.html"}, "mat": {"name": "안경재료학", "page": "s-mat.html"}, "anat": {"name": "눈 해부·생리", "page": "s-anat.html"}, "dis": {"name": "안질환", "page": "s-dis.html"}, "refr": {"name": "굴절검사", "page": "s-refr.html"}, "bv": {"name": "시기능이상(양안시)", "page": "s-bv.html"}, "cl": {"name": "콘택트렌즈", "page": "s-cl.html"}, "fab": {"name": "안경 조제·가공", "page": "s-fab.html"}, "inst": {"name": "안광학기기", "page": "s-inst.html"}, "prac": {"name": "실기", "page": "s-prac.html"}}, "exam": {"y": 2026, "m": 12, "d": 19}, "mocks": [{"name": "기하광학 미니 모의고사 20문항 · 18분", "desc": "기하광학만, 실전 속도(문항당 약 53초)", "mix": {"geo": 20}, "min": 18}, {"name": "기하광학 실전 모의고사 40문항 · 36분", "desc": "기하광학 전 단원 무작위", "mix": {"geo": 40}, "min": 36}, {"name": "전 과목 혼합 모의고사 50문항 · 45분", "desc": "모든 과목 섞어서 (기하광학 비중 높게)", "mix": {"geo": 10, "law": 4, "sopt": 4, "phy": 3, "mat": 3, "anat": 4, "dis": 4, "refr": 4, "bv": 3, "cl": 4, "fab": 3, "inst": 2, "prac": 2}, "min": 45}]};</script><script>(function(root){
+'use strict';
+// 직접 입력 채점: 숫자 해석 · 허용오차(표시 반올림 단위의 절반) · 흔한 실수 · 힌트 가리기
+function parseInput(s){
+  if (s == null) return null;
+  var t = String(s).trim().replace(/[\u2212\u2013\u2014\uFE63\uFF0D]/g, '-').replace(/[,\uFF0C]/g, '.').replace(/\s+/g, '');
+  t = t.replace(/(D|cm|mm|m|nm|lx|°|Δ|%|배|개|도)$/i, '');
+  if (!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(t)) return null;
+  var x = parseFloat(t), m = t.match(/\.(\d+)$/);
+  if (!isFinite(x)) return null;
+  return {x: x, dec: m ? m[1].length : 0};
+}
+function decOf(str){ var m = String(str).match(/\.(\d+)/); return m ? m[1].length : 0; }
+// inp: {v, disp, approx?, pool?, dispStr?}
+function tolInfo(inp){
+  var v = inp.v, disp = inp.disp, diff = Math.abs(disp - v);
+  if (inp.pool){ var k0 = decOf(inp.dispStr || ''); return {exact: false, k: k0, tol: 0.5 * Math.pow(10, -k0)}; }
+  var rounded = diff > 1e-9 * Math.max(1, Math.abs(v));
+  if (!rounded && !inp.approx) return {exact: true, k: 9, tol: 1e-6 * Math.max(1, Math.abs(v))};
+  var k = 0; for (var j = 3; j >= 0; j--){ if (diff <= 0.5 * Math.pow(10, -j) + 1e-12){ k = j; break; } }
+  if (!rounded && inp.approx) k = Math.max(k, 0);
+  return {exact: false, k: k, tol: 0.5 * Math.pow(10, -k)};
+}
+function near(x, v, ti, dec){
+  if (Math.abs(x - v) <= ti.tol + 1e-9) return true;
+  if (!ti.exact && dec >= 1 && dec >= ti.k - 1 && Math.abs(x - v) <= 0.5 * Math.pow(10, -dec) + 1e-9 && Math.abs(x - v) <= 0.01 * Math.abs(v) + 1e-9) return true;
+  return false;
+}
+function check(inp, str, dir){
+  var p = parseInput(str);
+  if (!p) return {ok: false, bad: 1, msg: '숫자만 입력해 주세요 (예: -1.5, +2, 2.00).'};
+  if (inp.dirs && inp.dirs.length && !dir) return {ok: false, bad: 1, msg: '방향(' + inp.dirs.join(' / ') + ')을 먼저 골라 주세요.'};
+  var ti = tolInfo(inp), numOk = near(p.x, inp.v, ti, p.dec), dirOk = !inp.dirs || dir === inp.dir;
+  if (numOk && dirOk) return {ok: true, x: p.x};
+  var why = '';
+  if (numOk && !dirOk) why = '크기는 맞았어요. 방향(위치) 규칙을 다시 생각해 보세요.';
+  else {
+    (inp.mist || []).some(function(m){ if (m.v !== inp.v && Math.abs(m.v - inp.v) > ti.tol && near(p.x, m.v, {exact: false, k: ti.k, tol: Math.max(ti.tol, 1e-6)}, p.dec)){ why = m.w; return true; } return false; });
+    if (!why && inp.v !== 0 && near(-p.x, inp.v, ti, p.dec)) why = '크기는 맞았는데 부호(+/−)가 반대예요.';
+    if (!why && inp.v !== 0){ var r = p.x / inp.v; if (Math.abs(r - 10) < 0.02 || Math.abs(r - 0.1) < 0.002 || Math.abs(r - 100) < 0.2 || Math.abs(r - 0.01) < 0.0002) why = '자릿수가 10배 단위로 달라요. 단위(cm↔m, mm↔cm)를 확인해 보세요.'; }
+  }
+  return {ok: false, x: p.x, why: why};
+}
+// 해설 문장을 단계로 나누고 정답 수치는 □로 가림
+function steps(e){
+  var t = String(e).replace(/<[^>]+>/g, '');
+  return t.split(/(?:\.\s+|\s*→\s*)/).map(function(s){ return s.trim(); }).filter(function(s){ return s.length > 1; });
+}
+function mask(text, inp){
+  if (!inp) return text;
+  var ti = tolInfo(inp);
+  return String(text).replace(/[+\u2212\-]?\d+(?:\.\d+)?/g, function(m, off, all){ var before = all.slice(0, off); if (!/(^|[=≈])\s*$/.test(before)) return m; var x = parseFloat(m.replace('\u2212', '-')); return (Math.abs(Math.abs(x) - Math.abs(inp.v)) <= Math.max(ti.tol, 0.005) + 1e-9 || Math.abs(Math.abs(x) - Math.abs(inp.disp)) < 1e-9) ? '□' : m; })
+    .replace(new RegExp('(' + (inp.dirs || []).map(function(d){ return d.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }).join('|') + ')(?=[^가-힣]|$)', 'g'), function(m){ return inp.dirs && inp.dirs.length ? '□' : m; });
+}
+function hint(e, level, inp){
+  var ss = steps(e);
+  if (!ss.length) return '';
+  var n = Math.min(level, Math.max(1, ss.length - 1));
+  return ss.slice(0, n).map(function(s){ return mask(s, inp); }).join(' → ');
+}
+var API = {parseInput: parseInput, tolInfo: tolInfo, check: check, steps: steps, hint: hint, mask: mask};
+root.TTCHK = API;
+if (typeof module !== 'undefined') module.exports = API;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+(function(){
 'use strict';
 var D = window.TT || {}, TB = window.TTB || {bank: {}, types: {}, order: []}, GEN = window.TTGEN || null;
 var BANK = {}; Object.keys(TB.bank || {}).forEach(function(k){ BANK[k] = TB.bank[k]; }); Object.keys(D.bank || {}).forEach(function(k){ BANK[k] = D.bank[k]; });
@@ -201,7 +285,7 @@ function shuffle(a){ a = a.slice(); for (var i = a.length - 1; i > 0; i--){ var 
 var KEY = 'tutor-v1';
 function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
 var S = load(); S.res = S.res || {}; S.wrong = S.wrong || {}; S.plan = S.plan || {}; S.mocks = S.mocks || [];
-S.pref = S.pref || {}; S.types = S.types || {}; S.skip = S.skip || {}; S.dgen = S.dgen || {};
+S.pref = S.pref || {}; S.types = S.types || {}; S.skip = S.skip || {}; S.dgen = S.dgen || {}; S.mast = S.mast || {};
 if (!S.pref.diff || !S.pref.diff.length) S.pref.diff = [1, 2, 3];
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
 function isGen(id){ return String(id).indexOf('x~') === 0; }
@@ -226,7 +310,7 @@ function getQ(id){
   var p = String(id).split('~'), t = p[1], d = +p[2], seed = +p[3], ty = TYPES[t];
   if (!ty || !ty.g) return null;
   var g = GEN.make(ty.g, seed, d); if (!g) return null;
-  var q = {id: id, s: ty.s, u: genUnit(t), lv: g.d === 3 ? 3 : 2, q: g.q, o: g.o, w: g.w, a: g.a, e: g.e, kind: '계산', chk: false, t: t, d: g.d, gen: 1};
+  var q = {id: id, s: ty.s, u: genUnit(t), lv: g.d === 3 ? 3 : 2, q: g.q, o: g.o, w: g.w, a: g.a, e: g.e, kind: '계산', chk: false, t: t, d: g.d, gen: 1, inp: g.inp || null};
   GCACHE[id] = q; return q;
 }
 function genLevels(t){ var ty = TYPES[t]; return ty && ty.g && GEN && GEN.levels[ty.g] ? GEN.levels[ty.g] : []; }
@@ -330,7 +414,7 @@ function addExtra(d, q){
     var r = nextQ(q.t, ds, q.id); if (!r) return;
     if (d._opt && d._opt.stream){ d._opt.stream(r); return; }
     var box = $('.xq', d), n = box.children.length + 1;
-    var c = qCard(r.q, '추가 ' + n, undefined, {});
+    var c = drillCard(r.q, '추가 ' + n, {});
     if (r.note){ var nt = document.createElement('div'); nt.className = 'note xnote'; nt.textContent = r.note; c.insertBefore(nt, c.children[1]); }
     box.appendChild(c); c.scrollIntoView({block: 'start'}); window.scrollBy(0, -70);
     document.body.setAttribute('data-extra', JSON.stringify({from: q.id, to: r.q.id, t: q.t, d: r.q.d, k: k}));
@@ -347,6 +431,114 @@ function diffChips(onchange){
     if (onchange) onchange();
   }; });
   return w;
+}
+// ---------- 직접 풀기(추가문제·유형별 연습): 직접 입력 · 힌트 후 재도전 · 해설 보기 · 숙달 ----------
+var CK = window.TTCHK || null;
+function poolInp(q){
+  if (q.kind !== '계산' || !GEN || !GEN.splitNum) return null;
+  var sp = q.o.map(function(o){ return GEN.splitNum(String(o).replace(/<[^>]+>/g, '')); });
+  if (sp.some(function(x){ return !x; })) return null;
+  var c = sp[q.a];
+  if (sp.some(function(x){ return x.pre !== c.pre || x.suf !== c.suf; })) return null;
+  return {v: c.v, disp: c.v, pool: 1, dispStr: c.n, pre: c.pre, suf: c.suf, mist: sp.map(function(x, i){ return i === q.a ? null : {v: x.v, w: q.w[i]}; }).filter(Boolean)};
+}
+function maskInp(q, inp){ if (inp) return inp; var sp = GEN && GEN.splitNum ? GEN.splitNum(String(q.o[q.a]).replace(/<[^>]+>/g, '')) : null; return sp ? {v: sp.v, disp: sp.v} : null; }
+function mastery(t, okFresh){
+  if (!t) return; var m = S.mast[t] || {s: 0};
+  if (okFresh) m.s++; else m.s = 0;
+  if (m.s >= 3 && !m.m) m.m = Date.now();
+  S.mast[t] = m; save();
+}
+function mastBadge(t){ var m = S.mast[t]; if (!m) return ''; return m.m ? '<span class="tag mast">숙달 ✓</span>' : (m.s ? '<span class="tag">연속 ' + m.s + '/3</span>' : ''); }
+function drillCard(q, n, opt){
+  opt = opt || {};
+  var inp = q.inp || poolInp(q), isCalc = q.kind === '계산', mk = maskInp(q, inp);
+  var useIn = !!(inp && CK && S.pref.input !== 'choice');
+  var fresh = !!(q.gen || (!q.rep && !S.res[q.id]));
+  var d = document.createElement('div'); d.className = 'q drill'; d.setAttribute('data-id', q.id); if (q.d) d.setAttribute('data-d', q.d);
+  var h = '<div class="qh"><span class="num">' + (n ? n + (typeof n === 'number' ? '.' : '') : '') + '</span>' + dBadge(q.d) + '<span class="stars">' + stars(q.lv) + '</span>'
+    + '<span class="tag est">' + esc(subjName(q)) + (unitName(q) ? ' · ' + esc(unitName(q)) : '') + '</span>'
+    + (isCalc ? '<span class="tag ok">계산</span>' : '') + (q.gen ? '<span class="tag gen">새 숫자</span>' : '') + (q.rep ? '<span class="tag">다시·보기 섞음</span>' : '') + mastBadge(q.t) + '</div>';
+  if (typeName(q)) h += '<div class="tname">유형: ' + esc(typeName(q)) + '</div>';
+  h += '<div class="qt">' + q.q + '</div>';
+  if (inp && CK) h += '<div class="mrow"><button type="button" class="btn l mtog"></button></div>';
+  if (inp && CK){
+    var pre = String(inp.pre || '').replace('§', '').trim(), suf = String(inp.suf || '').replace(/,?\s*§/, '').trim();
+    h += '<div class="inbox">';
+    if (inp.dirs) h += '<div class="ctrl dirs"><span class="note">방향</span>' + inp.dirs.map(function(x){ return '<button type="button" class="chip dsel" data-dir="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>';
+    h += '<div class="inrow">' + (pre ? '<span class="pre">' + esc(pre) + '</span>' : '') + '<button type="button" class="pm" aria-label="부호 바꾸기 (+/−)">±</button><input class="ans" type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-label="답 입력" placeholder="숫자 입력">'
+      + (suf ? '<span class="suf">' + esc(suf) + '</span>' : '') + '<button type="button" class="btn o go">확인</button></div><div class="note">예: -1.5, +2, 2.00 (쉼표 소수점도 돼요)</div></div>';
+  }
+  h += '<div class="ochoice">';
+  q.o.forEach(function(o, i){ h += '<button type="button" class="opt" data-i="' + i + '">' + CIRC[i] + ' ' + o + '</button>'; });
+  h += '</div><div class="fb" aria-live="polite" hidden></div>';
+  h += '<div class="qbar"><button type="button" class="btn l pass">패스</button><button type="button" class="btn l show">해설 보기</button></div>';
+  h += '<details class="memo"><summary>풀이 메모</summary><textarea rows="4" placeholder="여기에 계산을 적어 보세요 (저장되지 않아요)"></textarea></details>';
+  h += '<div class="diag" hidden></div><div class="xq"></div>';
+  d.innerHTML = h; d._q = q; d._opt = opt;
+  var st = {att: 0, rec: false, done: false, dir: null};
+  var fb = $('.fb', d), ochoice = $('.ochoice', d), inbox = $('.inbox', d), tog = $('.mtog', d);
+  function setMode(inMode){ useIn = inMode; if (inbox) inbox.hidden = !inMode; ochoice.hidden = inMode && !st.done; if (tog) tog.textContent = inMode ? '보기로 풀기 (5지선다)' : '직접 입력으로 풀기'; }
+  setMode(useIn);
+  if (tog) tog.onclick = function(){ if (st.done) return; S.pref.input = useIn ? 'choice' : 'input'; save(); setMode(!useIn); if (useIn){ var a = $('.ans', d); if (a) a.focus(); } };
+  function finish(kind, x){
+    st.done = true; d.setAttribute('data-done', '1'); d.setAttribute('data-state', kind);
+    $$('.opt', d).forEach(function(b, i){ b.disabled = true; if (i === q.a) b.classList.add('right'); });
+    if (inbox) $$('input,button', inbox).forEach(function(el){ el.disabled = true; });
+    if (tog) tog.hidden = true; ochoice.hidden = false; $('.qbar', d).hidden = true;
+    var dg = $('.diag', d);
+    var top = kind === 'ok' ? '<span class="ok">정답!</span>' + (st.att > 1 ? ' (' + st.att + '번째 시도 — 첫 시도 기록은 오답)' : ' (첫 시도)') : '<span class="no">해설을 봤어요 — 미해결</span> (오답노트에 저장)';
+    top += ' · 정답 <b>' + CIRC[q.a] + ' ' + q.o[q.a] + '</b>' + (x != null ? ' · 입력 ' + esc(String(x)) : '');
+    var hh = top + '<p>' + q.e + '</p><div class="note"><b>보기별 해설(흔한 실수)</b></div>';
+    q.o.forEach(function(o, i){ hh += '<div class="why' + (i === q.a ? ' c' : '') + '">' + CIRC[i] + ' ' + (i === q.a ? '(정답) ' : '') + q.w[i] + '</div>'; });
+    var ms = S.mast[q.t]; if (ms && q.t) hh += '<div class="note mastl">' + (ms.m ? '이 유형 <b>숙달 ✓</b>' : '숙달까지: 새 문제 첫 시도 연속 정답 ' + ms.s + '/3') + '</div>';
+    dg.innerHTML = hh; dg.hidden = false; fb.hidden = true;
+    if (q.t) addExtra(d, q);
+    document.body.setAttribute('data-drill', JSON.stringify({id: q.id, state: kind, att: st.att, mast: S.mast[q.t] || null}));
+  }
+  function attempt(ok, why, x){
+    st.att++;
+    if (!st.rec){ st.rec = true; record(q.id, ok); mastery(q.t, ok && fresh); if (opt.onanswer) opt.onanswer(d, q, ok); }
+    if (ok){ finish('ok', x); return; }
+    var hb = '<b class="no">아직 아니에요</b> (시도 ' + st.att + ')';
+    if (!isCalc && !inp){
+      $$('.opt', d).forEach(function(b){ b.disabled = true; });
+      hb += '<p>정답은 아직 공개하지 않아요. 같은 유형의 <b>다른 문제</b>로 다시 도전하거나 해설을 보세요.</p><button type="button" class="btn o retry">다른 문제로 재도전</button>';
+      fb.innerHTML = hb; fb.hidden = false;
+      $('.retry', fb).onclick = function(){ var r = nextQ(q.t, S.pref.diff.slice(), q.id); if (!r) return;
+        if (r.q.id === q.id) r.note = '이 유형은 문제가 하나뿐이라 보기 순서만 바꿨어요.';
+        $('.retry', fb).disabled = true;
+        if (opt.stream){ opt.stream(r); return; }
+        var c = drillCard(r.q, '재도전', {}); if (r.note){ var nt = document.createElement('div'); nt.className = 'note xnote'; nt.textContent = r.note; c.insertBefore(nt, c.children[1]); }
+        $('.xq', d).appendChild(c); c.scrollIntoView({block: 'start'}); window.scrollBy(0, -70);
+        document.body.setAttribute('data-retry', JSON.stringify({from: q.id, to: r.q.id, t: q.t})); };
+      document.body.setAttribute('data-drill', JSON.stringify({id: q.id, state: 'wrong-concept', att: st.att}));
+      return;
+    }
+    var lv = Math.min(st.att, 2), hint = CK ? CK.hint(q.e, lv, mk) : '';
+    if (why) hb += '<p><b>점검:</b> ' + (CK ? CK.mask(why, mk) : why) + '</p>';
+    if (hint) hb += '<p><b>힌트 ' + lv + '</b> ' + esc(hint) + '</p>';
+    hb += '<p class="note">' + (st.att >= 2 ? '막히면 「해설 보기」를 눌러요(미해결로 기록).' : '다시 풀어서 입력해 보세요. 정답은 아직 공개하지 않아요.') + '</p>';
+    fb.innerHTML = hb; fb.hidden = false;
+    var a = $('.ans', d); if (a && useIn){ a.select(); }
+    document.body.setAttribute('data-drill', JSON.stringify({id: q.id, state: 'wrong', att: st.att, hint: lv}));
+  }
+  $$('.opt', d).forEach(function(b){ b.addEventListener('click', function(){ if (st.done || b.disabled) return; var i = +b.getAttribute('data-i');
+    if (i === q.a){ attempt(true, '', null); return; }
+    b.disabled = true; b.classList.add('wrong'); attempt(false, q.w[i], null); }); });
+  if (inbox){
+    var ain = $('.ans', d);
+    $$('.dsel', d).forEach(function(b){ b.onclick = function(){ st.dir = b.getAttribute('data-dir'); $$('.dsel', d).forEach(function(x){ x.classList.toggle('on', x === b); }); }; });
+    $('.pm', d).onclick = function(){ var v = ain.value.trim().replace(/^[\u2212]/, '-'); ain.value = v.charAt(0) === '-' ? v.slice(1) : (v.charAt(0) === '+' ? '-' + v.slice(1) : '-' + v); ain.focus(); };
+    function go(){ if (st.done) return; var r = CK.check(inp, ain.value, st.dir);
+      if (r.bad){ fb.innerHTML = '<span class="note">' + esc(r.msg) + '</span>'; fb.hidden = false; return; }
+      attempt(r.ok, r.why || '', ain.value.trim()); }
+    $('.go', d).onclick = go;
+    ain.addEventListener('keydown', function(e){ if (e.key === 'Enter'){ e.preventDefault(); go(); } });
+  }
+  $('.show', d).onclick = function(){ if (st.done) return; if (!st.rec){ st.rec = true; record(q.id, false); if (opt.onanswer) opt.onanswer(d, q, false); } mastery(q.t, false); finish('shown', null); };
+  $('.pass', d).onclick = function(){ if (st.done) return; if (!st.att) pass(d, q); else if (opt.onpass) opt.onpass(d, q); };
+  return d;
 }
 // ---------- 문제 목록 (data-qs) ----------
 function mountList(root){
@@ -491,7 +683,7 @@ function mountPractice(root){
       order.filter(function(t){ return TYPES[t].s === s; }).forEach(function(t){
         var ty = TYPES[t], gl = genLevels(t), ds = {1: 0, 2: 0, 3: 0};
         ty.ids.forEach(function(id){ if (BANK[id]) ds[BANK[id].d]++; });
-        h += '<button type="button" class="trow" data-t="' + t + '"><b>' + esc(ty.n) + '</b><span class="note">문제 ' + ty.ids.length + '개 (하' + ds[1] + '·중' + ds[2] + '·상' + ds[3] + ')' + (gl.length ? ' <span class="tag gen">새 숫자 무한 ' + gl.map(function(v){ return DN[v]; }).join('·') + '</span>' : '') + ' · 내 기록 ' + pct(S.types[t]) + '</span></button>';
+        h += '<button type="button" class="trow" data-t="' + t + '"><b>' + esc(ty.n) + '</b><span class="note">문제 ' + ty.ids.length + '개 (하' + ds[1] + '·중' + ds[2] + '·상' + ds[3] + ')' + (gl.length ? ' <span class="tag gen">새 숫자 무한 ' + gl.map(function(v){ return DN[v]; }).join('·') + '</span>' : '') + ' · 내 기록 ' + pct(S.types[t]) + ' ' + mastBadge(t) + '</span></button>';
       });
       h += '</div>';
     });
@@ -508,14 +700,14 @@ function mountPractice(root){
   }
   function run(t){
     var ty = TYPES[t], sc = {r: 0, n: 0, p: 0}, cur = null, num = 0;
-    root.innerHTML = '<div class="card ptop"><button type="button" class="btn l back">← 유형 목록</button><h2 style="margin:.3em 0">' + esc(ty.n) + '</h2><div class="score"></div><div class="pdc"></div></div><div class="pq"></div>';
+    root.innerHTML = '<div class="card ptop"><button type="button" class="btn l back">← 유형 목록</button><h2 style="margin:.3em 0">' + esc(ty.n) + ' ' + mastBadge(t) + '</h2><p class="note">계산 유형은 <b>직접 입력</b>(숫자·부호), 틀리면 힌트를 보고 다시. 새 문제 첫 시도 <b>연속 3번</b> 정답이면 숙달 ✓.</p><div class="score"></div><div class="pdc"></div></div><div class="pq"></div>';
     $('.pdc', root).appendChild(diffChips(function(){}));
     var pq = $('.pq', root), scEl = $('.score', root);
     function upd(){ scEl.innerHTML = '이번 연습: <b>' + sc.r + ' / ' + sc.n + '</b>' + (sc.n ? ' (' + Math.round(sc.r / sc.n * 100) + '%)' : '') + (sc.p ? ' · 패스 ' + sc.p : '') + ' · 누적 ' + pct(S.types[t]); document.body.setAttribute('data-practice', JSON.stringify({t: t, r: sc.r, n: sc.n, p: sc.p, cur: cur && cur.id, d: cur && cur.d})); }
     function show(r){
       if (!r){ pq.innerHTML = '<div class="card">문제를 만들 수 없어요.</div>'; return; }
       cur = r.q; num++; pq.innerHTML = '';
-      var c = qCard(r.q, num, undefined, {stream: show, onanswer: function(d, q, ok){ sc.n++; if (ok) sc.r++; upd(); }, onpass: function(){ sc.p++; upd(); show(nextQ(t, S.pref.diff.slice(), cur.id)); }});
+      var c = drillCard(r.q, num, {stream: show, onanswer: function(d, q, ok){ sc.n++; if (ok) sc.r++; upd(); }, onpass: function(){ sc.p++; upd(); show(nextQ(t, S.pref.diff.slice(), cur.id)); }});
       if (r.note){ var nt = document.createElement('div'); nt.className = 'note xnote'; nt.textContent = r.note; c.insertBefore(nt, c.children[1]); }
       pq.appendChild(c); upd(); var top = $('.ptop', root); if (top){ top.scrollIntoView({block: 'start'}); window.scrollBy(0, -100); }
     }
@@ -556,6 +748,8 @@ function mountHome(){
     Object.keys(S.dgen).forEach(function(d){ if (bd[d]){ bd[d][0] += S.dgen[d].r; bd[d][1] += S.dgen[d].r + S.dgen[d].w; } });
     var dh = '<div class="dstat">' + [1, 2, 3].map(function(d){ var x = bd[d]; return '<div>' + dBadge(+d) + ' <b>' + (x[1] ? Math.round(x[0] / x[1] * 100) + '%' : '—') + '</b><span class="note">' + x[1] + '회</span></div>'; }).join('') + '</div><p class="note" style="text-align:center;margin:2px 0 0">난이도별 정답률 (추가·생성 문제 포함)</p>';
     st.insertAdjacentHTML('afterend', ''); var old = $('#dstatw'); if (old) old.remove();
+    var mt = Object.keys(S.mast).filter(function(t){ return S.mast[t].m && TYPES[t]; });
+    dh += '<p class="note" style="text-align:center;margin:4px 0 0">숙달 유형 <b>' + mt.length + '</b> / ' + Object.keys(TYPES).length + (mt.length ? ' · ' + mt.map(function(t){ return '<a href="practice.html#t=' + t + '" class="tag mast">' + esc(TYPES[t].n) + ' ✓</a>'; }).join(' ') : ' — 유형별 연습에서 새 문제를 첫 시도에 연속 3번 맞히면 숙달') + '</p>';
     var w = document.createElement('div'); w.id = 'dstatw'; w.innerHTML = dh; st.parentNode.insertBefore(w, st.nextSibling);
     var pd = $('#plandone'); if (pd) pd.textContent = done;
   }
