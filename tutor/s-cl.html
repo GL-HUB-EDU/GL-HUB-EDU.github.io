@@ -140,160 +140,392 @@ header.top .brand{font-size:12px;opacity:.85;white-space:nowrap}
 .subj-tiles a.geo{border-color:#e07b00;background:#fff8ec;grid-column:1/-1}
 a.chip{text-decoration:none;display:inline-block;margin:3px 2px}
 .result{scroll-margin-top:120px}
+.bigcta.p{background:#7b3fb5}
+.tag.dif{font-weight:800;border-width:1.5px}
+.tag.dif.d1,.chip.dif.d1.on{color:#1b7a43;border-color:#1b7a43}
+.tag.dif.d2,.chip.dif.d2.on{color:#b35f00;border-color:#e07b00}
+.tag.dif.d3,.chip.dif.d3.on{color:#c0392b;border-color:#c0392b}
+.chip.dif.on{background:#fff;font-weight:800;box-shadow:inset 0 0 0 1.5px currentColor}
+.dchips .note{margin-right:4px}
+.tag.gen{color:#7b3fb5;border-color:#7b3fb5}
+.tag.sk{color:#667;border-color:#99a}
+.tname{font-size:.78em;color:#667;margin:2px 0 4px}
+.qbar{margin:6px 0 2px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.qbar .note{font-size:.8em}
+.q.skipped{opacity:.75;border-left:4px solid #99a}
+.xtra{margin-top:10px;padding-top:8px;border-top:1px dashed #cdd5e2}
+.xtra .btn{margin:3px 4px 3px 0}
+.xq .q{border:2px solid #e9dcf6;margin-top:10px}
+.xnote{color:#7b3fb5;font-size:.8em}
+.nav{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;padding:4px 0;scroll-margin-top:110px}
+.nav[hidden]{display:none}
+.timer{cursor:pointer}
+.timer .ts{display:block;font-size:.62em;font-weight:600;opacity:.92}
+.nav button{border:1px solid #cdd5e2;background:#fff;border-radius:6px;font-size:12px;padding:5px 0;min-width:0}
+.nav button.a{background:#2a6fdb;color:#fff;border-color:#2a6fdb}
+.nav button.l{background:#fff1dc;border-color:#e07b00;color:#b35f00;font-weight:700}
+.mixsel{background:#f2ecfb;border-radius:10px;padding:8px 10px;margin:8px 0}
+.mixsel label.chip{cursor:pointer}
+.mixsel input{margin:0 2px 0 0;vertical-align:-2px}
+.tlist{display:grid;gap:6px}
+.trow{display:block;width:100%;text-align:left;background:#fff;border:2px solid #d7deea;border-radius:12px;padding:9px 11px;font:inherit;color:#1d2330;cursor:pointer}
+.trow b{display:block;color:#1f3a5f}
+.trow .note{font-size:.8em}
+.score{font-size:.95em;margin:4px 0}
+.dstat{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center;margin-top:8px}
+.dstat div{background:#fff;border-radius:12px;padding:6px;box-shadow:0 1px 3px rgba(20,40,80,.08)}
+.dstat b{font-size:1.15em;color:#1f3a5f}
+.dstat .note{display:block;font-size:.75em}
+.qbar[hidden],.xtra[hidden]{display:none}
+.chip.dif:not(.on){border-color:#cdd5e2;color:#9aa3b2;background:#f4f5f8;text-decoration:line-through}
 </style></head><body>
-<header class="top"><div class="in"><span class="ttl">콘택트렌즈</span><span class="brand">안경사 족집게 과외</span></div><nav class="tabs"><a href="index.html">홈</a><a href="geo-basics.html">기하 개념도</a><a href="geo.html">기하 핵심</a><a href="geo-quiz.html">기하 문제</a><a href="subjects.html" class=on>전 과목</a><a href="mock.html">모의고사</a><a href="wrong.html">오답노트</a><a href="last.html">한 장 요약</a><a href="about.html">출처·안내</a></nav></header>
+<header class="top"><div class="in"><span class="ttl">콘택트렌즈</span><span class="brand">안경사 족집게 과외</span></div><nav class="tabs"><a href="index.html">홈</a><a href="geo-basics.html">기하 개념도</a><a href="geo.html">기하 핵심</a><a href="geo-quiz.html">기하 문제</a><a href="subjects.html" class=on>전 과목</a><a href="practice.html">유형별 연습</a><a href="mock.html">모의고사</a><a href="wrong.html">오답노트</a><a href="last.html">한 장 요약</a><a href="about.html">출처·안내</a></nav></header>
 <main><h1>콘택트렌즈</h1><div class="card"><p class="meta">2교시 시광학응용 · 전안부·재질·변수·광학·피팅·관리·합병증</p></div>
 <div class="core"><h2>이것만은 꼭 (★ 순위)</h2><h3><span class="stars">★★★</span></h3><ul><li>눈물렌즈: 0.05 mm ≈ 0.25 D, SAM-FAP. 가파르면 + 눈물렌즈 → 렌즈에 − 추가.</li><li>정점간거리: ±4.00 D 넘으면 보정, 마이너스 약하게·플러스 강하게.</li><li>형광: 중심 고임 = steep, 중심 접촉 = flat. 소프트 tight = 움직임↓·압흔.</li></ul><h3><span class="stars">★★☆</span></h3><ul><li>잔여난시 = 수정체 난시(RGP 착용 시). 토릭 회전 LARS.</li><li>합병증: GPC(윗눈꺼풀 유두), 가시아메바(수돗물·심한 통증), 신생혈관(저산소).</li></ul><h3><span class="stars">★☆☆</span></h3><ul><li>관리: 과산화수소는 중화 필수. 오르소-K(역기하), 모노비전.</li></ul></div><svg class="fig" viewBox="0 0 340 202" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RGP 피팅 비교" font-family="'NG','Sym','Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',sans-serif"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f3a5f"/></marker><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker></defs><circle cx="65" cy="65" r="45" fill="#0b2a12" stroke="#666"/><circle cx="65" cy="65" r="25" fill="#3fdc63"/><text x="65" y="132" font-size="12" fill="#1f3a5f" text-anchor="middle" font-weight="bold">스티프(가파름)</text><text x="65" y="150" font-size="11" fill="#333" text-anchor="middle" font-weight="normal">가운데 고임(초록)</text><text x="65" y="168" font-size="11" fill="#c0392b" text-anchor="middle" font-weight="normal">BC 크게(플랫하게)</text><circle cx="175" cy="65" r="45" fill="#0b2a12" stroke="#666"/><circle cx="175" cy="65" r="44" fill="#1f8a3a"/><text x="175" y="132" font-size="12" fill="#1f3a5f" text-anchor="middle" font-weight="bold">정렬(알맞음)</text><text x="175" y="150" font-size="11" fill="#333" text-anchor="middle" font-weight="normal">얇고 고름</text><text x="175" y="168" font-size="11" fill="#c0392b" text-anchor="middle" font-weight="normal">그대로</text><circle cx="285" cy="65" r="45" fill="#0b2a12" stroke="#666"/><circle cx="285" cy="65" r="44" fill="#3fdc63"/><circle cx="285" cy="65" r="26" fill="#0b2a12"/><text x="285" y="132" font-size="12" fill="#1f3a5f" text-anchor="middle" font-weight="bold">플랫(납작)</text><text x="285" y="150" font-size="11" fill="#333" text-anchor="middle" font-weight="normal">가운데 접촉(어두움)</text><text x="285" y="168" font-size="11" fill="#c0392b" text-anchor="middle" font-weight="normal">BC 작게(스티프하게)</text><text x="170" y="194" font-size="11" fill="#666" text-anchor="middle" font-weight="normal">RGP 형광 염색 모양 (직접 그린 모식도)</text></svg>
 <h2>암기 카드</h2><div class="fcards"><div><b>눈물렌즈</b>0.05 mm ≈ 0.25 D</div><div><b>SAM-FAP</b>가파름 −, 평평 +</div><div><b>LARS</b>왼쪽 더하고 오른쪽 빼고</div><div><b>CL 환산</b>F/(1 − dF)</div><div><b>Dk/t</b>산소전달률</div><div><b>형광 중심 고임</b>steep</div></div><div class="mnem"><b>두문자 암기</b> ‘SAM-FAP’, ‘LARS’.</div><div class="trap"><b>함정</b><ul><li>가파른 피팅의 눈물렌즈를 −로.</li><li>LARS 방향 반대.</li><li>형광 중심 고임을 flat으로.</li></ul></div>
 <p class="src">출처: 국시원 출제범위(콘택트렌즈: 광학·피팅·관리·문제 해결), 표준 CL 교과 자체 정리.</p><h2>예상문제 14개</h2><div data-qs="cl-01,cl-02,cl-03,cl-04,cl-05,cl-06,cl-07,cl-08,cl-09,cl-10,cl-11,cl-12,cl-13,cl-51" data-filter></div></main>
 <footer><p>안경사 족집게 과외 · 자체 제작 학습자료(합격 보장 아님). 문제는 모두 새로 만든 예상문제예요. <a href="about.html">출처·안내</a></p></footer>
 <div class="askbar"><form id="askf"><input id="askq" type="text" placeholder="모르는 것 물어보기 (예: 버전스 부호)" aria-label="질문"><button type="submit">Grok</button><button type="button" id="askgpt" class="alt">ChatGPT</button></form></div>
-<script>window.TT={"page": "s-cl", "bank": {"cl-01": {"id": "cl-01", "s": "cl", "u": "core", "lv": 3, "q": "각막곡률 K = 7.80 mm인 눈에 베이스커브 7.70 mm RGP 렌즈를 끼웠다. 눈물렌즈의 굴절력은 약? (0.05 mm ≈ 0.25 D 법칙)", "o": ["+0.25 D", "−0.25 D", "−0.50 D", "+0.50 D", "0.00 D"], "w": ["0.10 mm는 0.25 D가 아니라 0.50 D.", "부호·크기 모두 틀림.", "가파르게 끼우면 +예요(SAM: 렌즈 도수에 마이너스 추가).", "BC가 0.10 mm 가파름 → 플러스 눈물렌즈 +0.50 D.", "BC와 K가 다르면 눈물렌즈 굴절력이 생겨요."], "a": 3, "e": "두문자 ‘SAM-FAP’: Steeper Add Minus, Flatter Add Plus (렌즈 도수 보정).", "kind": "계산", "chk": false}, "cl-02": {"id": "cl-02", "s": "cl", "u": "core", "lv": 3, "q": "위 경우(+0.50 D 눈물렌즈) 각막면 굴절이상이 −3.00 D라면 주문할 RGP 렌즈 도수는?", "o": ["−3.25 D", "−4.00 D", "−3.50 D", "−2.50 D", "−3.00 D"], "w": ["절반만 보정.", "과보정.", "눈물렌즈 +0.50을 상쇄 → −3.00 − 0.50 = −3.50 D.", "보정 방향 반대.", "눈물렌즈 무시."], "a": 2, "e": "SAM: 가파르게 → 마이너스 추가.", "kind": "계산", "chk": false}, "cl-03": {"id": "cl-03", "s": "cl", "u": "core", "lv": 3, "q": "안경 처방 −6.00 D(정점간거리 12 mm)를 소프트렌즈로 바꿀 때 가장 적절한 도수는?", "o": ["−6.50 D", "−5.00 D", "−5.50 D", "−6.00 D", "−6.25 D"], "w": ["방향 반대.", "과보정.", "−6 ÷ (1 + 0.072) = −5.60 → 0.25 D 단위로 −5.50 D.", "보정 안 함(±4.00 넘으면 보정).", "방향 반대."], "a": 2, "e": "Fc = F/(1 − dF). 마이너스는 CL에서 약해짐.", "kind": "계산", "chk": false}, "cl-04": {"id": "cl-04", "s": "cl", "u": "core", "lv": 3, "q": "RGP 렌즈 형광염색 검사에서 렌즈 중심부에 형광(초록)이 고여 있고 주변은 접촉(어두움)이다. 이 피팅은?", "o": ["가파른(steep) 피팅", "평평한(flat) 피팅", "판단 불가", "이상적 정렬 피팅", "편심 피팅"], "w": ["중심 고임 = 렌즈가 각막보다 가파름.", "평평하면 중심이 접촉(어두움)하고 주변이 고여요.", "형광 양상으로 판단 가능.", "정렬은 고르게 얇은 형광 + 가장자리 약간 고임.", "위치 문제는 다른 소견."], "a": 0, "e": "Steep → BC를 평평하게(숫자 크게), Flat → 가파르게.", "kind": "개념", "chk": false}, "cl-05": {"id": "cl-05", "s": "cl", "u": "core", "lv": 3, "q": "소프트렌즈가 너무 꽉 끼는(tight) 피팅의 소견으로 옳은 것은?", "o": ["깜빡여도 렌즈 움직임이 거의 없고 결막에 압박 자국이 남는다", "가장자리가 들뜬다", "깜빡일 때 시력이 흔들린다", "렌즈가 쉽게 빠진다", "움직임이 과도하다"], "w": ["Tight: 움직임↓, 결막 압흔, 깜빡임 직후 시력 일시 개선.", "Loose 소견.", "Loose 소견.", "Loose 소견.", "Loose 소견."], "a": 0, "e": "Tight → 더 평평한 BC 또는 작은 직경.", "kind": "개념", "chk": false}, "cl-06": {"id": "cl-06", "s": "cl", "u": "core", "lv": 3, "q": "구면 RGP 렌즈로 교정하고도 남는 잔여난시의 주된 원인은?", "o": ["각막 전면 난시", "렌즈 직경", "수정체(내부) 난시", "동공 크기", "눈물막 두께"], "w": ["RGP가 교정해요.", "무관해요.", "RGP + 눈물렌즈가 각막 전면 난시를 거의 없애므로, 남는 것은 내부(수정체) 난시.", "무관해요.", "주원인이 아니에요."], "a": 2, "e": "잔여난시 = 전체(굴절) 난시 − 각막 난시.", "kind": "개념", "chk": false}, "cl-07": {"id": "cl-07", "s": "cl", "u": "core", "lv": 2, "q": "토릭 소프트렌즈의 하단 축 표시가 검사자가 볼 때 왼쪽으로 10° 돌아가 안정되었다. 굴절 축이 180°일 때 주문 축은? (LARS)", "o": ["100°", "170°", "90°", "10°", "180°"], "w": ["아니에요.", "Right Subtract로 잘못 적용.", "아니에요.", "Left Add: 180 + 10 = 190 → 10°.", "회전 보정 안 함."], "a": 3, "e": "두문자 ‘LARS’: Left Add, Right Subtract (검사자 시점).", "kind": "계산", "chk": false}, "cl-08": {"id": "cl-08", "s": "cl", "u": "core", "lv": 2, "q": "하이드로겔 소프트렌즈의 산소투과율(Dk)에 대한 설명으로 옳은 것은?", "o": ["실리콘하이드로겔보다 항상 높다", "함수율과 무관하다", "함수율이 높을수록 Dk가 커진다", "Dk는 렌즈 도수와 같다", "두께가 두꺼울수록 Dk/t가 커진다"], "w": ["실리콘하이드로겔이 훨씬 높아요.", "관계 있어요.", "일반 하이드로겔은 물을 통해 산소 전달 → 함수율 비례.", "무관해요.", "두꺼우면 Dk/t 감소."], "a": 2, "e": "산소전달률 Dk/t: 재료 Dk ÷ 두께.", "kind": "개념", "chk": false}, "cl-09": {"id": "cl-09", "s": "cl", "u": "core", "lv": 2, "q": "콘택트렌즈 착용자의 윗눈꺼풀 안쪽에 큰 유두가 생기고 가려움·점액 분비·렌즈 위로 밀림이 있다. 의심 질환은?", "o": ["가시아메바 각막염", "검열반", "거대유두결막염(GPC)", "결막하출혈", "각막 신생혈관"], "w": ["심한 통증·수돗물 노출 관련.", "결막 퇴행 변화.", "GPC: 단백 침착·기계적 자극에 대한 면역반응.", "출혈.", "저산소 소견."], "a": 2, "e": "대처: 착용 중단·교체주기 단축(일회용)·세척 강화, 안과 의뢰.", "kind": "개념", "chk": false}, "cl-10": {"id": "cl-10", "s": "cl", "u": "core", "lv": 2, "q": "가시아메바 각막염의 위험 요인으로 가장 관련이 깊은 것은?", "o": ["렌즈를 수돗물로 헹구거나 착용한 채 수영", "안경 착용", "일회용 렌즈 매일 교체", "인공눈물 사용", "과산화수소 소독 후 중화"], "w": ["수돗물·수영장 물 → 가시아메바 노출.", "무관.", "위험 감소 행동.", "무관.", "올바른 관리."], "a": 0, "e": "증상에 비해 심한 통증이 특징 → 응급 의뢰.", "kind": "개념", "chk": false}, "cl-11": {"id": "cl-11", "s": "cl", "u": "core", "lv": 2, "q": "과산화수소 소독 시스템 사용 시 반드시 해야 하는 단계는?", "o": ["식염수 없이 바로 착용", "중화 없이 2시간 착용", "끓이기", "수돗물로 헹굼", "중화(촉매·중화정) 후 착용"], "w": ["위험.", "위험.", "소프트렌즈 손상.", "금기.", "중화하지 않으면 각막 화학 손상(작열감)."], "a": 4, "e": "다목적 용액: 문지르고 헹구기(rub & rinse) 권장.", "kind": "개념", "chk": false}, "cl-12": {"id": "cl-12", "s": "cl", "u": "core", "lv": 1, "q": "취침 중 역기하 렌즈를 착용해 각막 중심부를 일시적으로 편평하게 만들어 낮 동안 근시를 줄이는 방법은?", "o": ["모노비전", "피기백", "공막렌즈", "토릭 렌즈", "각막굴절교정(오르소케라톨로지)"], "w": ["노안 교정 방식.", "RGP를 소프트 위에 겹침.", "원추각막 등 불규칙 각막용.", "난시 교정.", "역기하 디자인으로 중심 편평화."], "a": 4, "e": "효과는 일시적, 중단하면 원래대로.", "kind": "개념", "chk": false}, "cl-13": {"id": "cl-13", "s": "cl", "u": "core", "lv": 1, "q": "노안 콘택트렌즈 방식 중 한 눈은 원용, 다른 눈은 근용으로 교정하는 것은?", "o": ["오르소케라톨로지", "토릭", "동시시 다초점", "교대시 이중초점", "모노비전"], "w": ["근시 교정.", "난시용.", "두 상을 동시에 맺는 방식.", "동공 위치 이동형.", "모노비전: 우세안 원용 보통."], "a": 4, "e": "모노비전은 입체시 저하 가능성 설명 필요.", "kind": "개념", "chk": false}, "cl-51": {"id": "cl-51", "s": "cl", "u": "core", "lv": 2, "q": "실리콘하이드로겔 렌즈의 특징으로 옳은 것은?", "o": ["RGP보다 딱딱하다", "산소투과성이 높아 저산소 합병증을 줄인다", "지질 침착이 전혀 없다", "함수율이 높을수록 Dk가 높다", "산소를 전혀 통과시키지 않는다"], "w": ["소프트렌즈예요.", "실리콘이 산소 통로 → 높은 Dk.", "지질 침착이 잘 생길 수 있어요.", "일반 하이드로겔의 특징(실리콘하이드로겔은 반대 경향).", "아님."], "a": 1, "e": "단점: 상대적으로 단단함(모듈러스), 지질 침착.", "kind": "개념", "chk": false}}, "units": {"geo:prop": "빛의 전파·버전스", "geo:refl": "반사·거울", "geo:refr": "굴절·전반사", "geo:prism": "프리즘·분산", "geo:thin": "얇은 렌즈·배율", "geo:comb": "렌즈 합성·두꺼운 렌즈", "geo:stop": "조리개·수차", "geo:app": "안경 응용 계산", "geo:basic": "기본 개념 확인", "law:core": "법규", "sopt:core": "안경광학", "phy:core": "물리광학", "mat:core": "재료학", "anat:core": "해부·생리", "dis:core": "안질환", "refr:core": "굴절검사", "bv:core": "양안시", "cl:core": "CL", "fab:core": "조제가공", "inst:core": "기기", "prac:core": "실기"}, "subjects": {"geo": {"name": "기하광학", "page": "geo.html"}, "law": {"name": "의료관계법규", "page": "s-law.html"}, "sopt": {"name": "안경광학", "page": "s-sopt.html"}, "phy": {"name": "물리광학", "page": "s-phy.html"}, "mat": {"name": "안경재료학", "page": "s-mat.html"}, "anat": {"name": "눈 해부·생리", "page": "s-anat.html"}, "dis": {"name": "안질환", "page": "s-dis.html"}, "refr": {"name": "굴절검사", "page": "s-refr.html"}, "bv": {"name": "시기능이상(양안시)", "page": "s-bv.html"}, "cl": {"name": "콘택트렌즈", "page": "s-cl.html"}, "fab": {"name": "안경 조제·가공", "page": "s-fab.html"}, "inst": {"name": "안광학기기", "page": "s-inst.html"}, "prac": {"name": "실기", "page": "s-prac.html"}}, "exam": {"y": 2026, "m": 12, "d": 19}, "mocks": [{"name": "기하광학 미니 모의고사 20문항 · 18분", "desc": "기하광학만, 실전 속도(문항당 약 53초)", "mix": {"geo": 20}, "min": 18}, {"name": "기하광학 실전 모의고사 40문항 · 36분", "desc": "기하광학 전 단원 무작위", "mix": {"geo": 40}, "min": 36}, {"name": "전 과목 혼합 모의고사 50문항 · 45분", "desc": "모든 과목 섞어서 (기하광학 비중 높게)", "mix": {"geo": 10, "law": 4, "sopt": 4, "phy": 3, "mat": 3, "anat": 4, "dis": 4, "refr": 4, "bv": 3, "cl": 4, "fab": 3, "inst": 2, "prac": 2}, "min": 45}]};</script><script>(function(){
+<script src="tt-data.js?v=c0ac419c"></script><script src="tt-gen.js?v=c0ac419c"></script>
+<script>window.TT={"page": "s-cl", "bank": {}, "units": {"geo:prop": "빛의 전파·버전스", "geo:refl": "반사·거울", "geo:refr": "굴절·전반사", "geo:prism": "프리즘·분산", "geo:thin": "얇은 렌즈·배율", "geo:comb": "렌즈 합성·두꺼운 렌즈", "geo:stop": "조리개·수차", "geo:app": "안경 응용 계산", "geo:basic": "기본 개념 확인", "law:core": "법규", "sopt:core": "안경광학", "phy:core": "물리광학", "mat:core": "재료학", "anat:core": "해부·생리", "dis:core": "안질환", "refr:core": "굴절검사", "bv:core": "양안시", "cl:core": "CL", "fab:core": "조제가공", "inst:core": "기기", "prac:core": "실기"}, "subjects": {"geo": {"name": "기하광학", "page": "geo.html"}, "law": {"name": "의료관계법규", "page": "s-law.html"}, "sopt": {"name": "안경광학", "page": "s-sopt.html"}, "phy": {"name": "물리광학", "page": "s-phy.html"}, "mat": {"name": "안경재료학", "page": "s-mat.html"}, "anat": {"name": "눈 해부·생리", "page": "s-anat.html"}, "dis": {"name": "안질환", "page": "s-dis.html"}, "refr": {"name": "굴절검사", "page": "s-refr.html"}, "bv": {"name": "시기능이상(양안시)", "page": "s-bv.html"}, "cl": {"name": "콘택트렌즈", "page": "s-cl.html"}, "fab": {"name": "안경 조제·가공", "page": "s-fab.html"}, "inst": {"name": "안광학기기", "page": "s-inst.html"}, "prac": {"name": "실기", "page": "s-prac.html"}}, "exam": {"y": 2026, "m": 12, "d": 19}, "mocks": [{"name": "기하광학 미니 모의고사 20문항 · 18분", "desc": "기하광학만, 실전 속도(문항당 약 53초)", "mix": {"geo": 20}, "min": 18}, {"name": "기하광학 실전 모의고사 40문항 · 36분", "desc": "기하광학 전 단원 무작위", "mix": {"geo": 40}, "min": 36}, {"name": "전 과목 혼합 모의고사 50문항 · 45분", "desc": "모든 과목 섞어서 (기하광학 비중 높게)", "mix": {"geo": 10, "law": 4, "sopt": 4, "phy": 3, "mat": 3, "anat": 4, "dis": 4, "refr": 4, "bv": 3, "cl": 4, "fab": 3, "inst": 2, "prac": 2}, "min": 45}]};</script><script>(function(){
 'use strict';
-var D = window.TT || {}, BANK = D.bank || {}, UN = D.units || {}, SUBJ = D.subjects || {};
-var CIRC = ['①','②','③','④','⑤'];
+var D = window.TT || {}, TB = window.TTB || {bank: {}, types: {}, order: []}, GEN = window.TTGEN || null;
+var BANK = {}; Object.keys(TB.bank || {}).forEach(function(k){ BANK[k] = TB.bank[k]; }); Object.keys(D.bank || {}).forEach(function(k){ BANK[k] = D.bank[k]; });
+var TYPES = TB.types || {}, UN = D.units || {}, SUBJ = D.subjects || {};
+var CIRC = ['①','②','③','④','⑤'], DN = {1: '하', 2: '중', 3: '상'};
 function $(s, r){ return (r || document).querySelector(s); }
 function $$(s, r){ return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
 function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
 function shuffle(a){ a = a.slice(); for (var i = a.length - 1; i > 0; i--){ var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
-// ---------- 저장 ----------
+// ---------- 저장 (tutor-v1: 기존 res/wrong/plan/mocks 그대로 + pref/types/skip/dgen 추가) ----------
 var KEY = 'tutor-v1';
 function load(){ try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ return {}; } }
 var S = load(); S.res = S.res || {}; S.wrong = S.wrong || {}; S.plan = S.plan || {}; S.mocks = S.mocks || [];
+S.pref = S.pref || {}; S.types = S.types || {}; S.skip = S.skip || {}; S.dgen = S.dgen || {};
+if (!S.pref.diff || !S.pref.diff.length) S.pref.diff = [1, 2, 3];
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
+function isGen(id){ return String(id).indexOf('x~') === 0; }
 function record(id, ok){
-  var r = S.res[id] || {r:0, w:0}; if (ok) r.r++; else r.w++; r.last = ok ? 1 : 0; r.t = Date.now(); S.res[id] = r;
+  var q = getQ(id);
+  if (!isGen(id)){ var r = S.res[id] || {r:0, w:0}; if (ok) r.r++; else r.w++; r.last = ok ? 1 : 0; r.t = Date.now(); S.res[id] = r; }
+  else if (q){ var g = S.dgen[q.d] || {r: 0, w: 0}; if (ok) g.r++; else g.w++; S.dgen[q.d] = g; }
+  if (q && q.t){ var ty = S.types[q.t] || {r: 0, w: 0}; if (ok) ty.r++; else ty.w++; ty.last = Date.now(); S.types[q.t] = ty; }
   if (!ok){ var w = S.wrong[id] || {n:0, ok:0}; w.n++; w.ok = 0; w.t = Date.now(); S.wrong[id] = w; }
   else if (S.wrong[id]){ S.wrong[id].ok = (S.wrong[id].ok || 0) + 1; if (S.wrong[id].ok >= 2) delete S.wrong[id]; }
+  if (S.skip[id]) delete S.skip[id];
   save();
 }
 window.TT_S = S;
+// ---------- 문제 가져오기: 원본 / 생성(x~유형~난이도~seed) ----------
+var GCACHE = {};
+function genUnit(t){ var ids = (TYPES[t] || {}).ids || []; var q0 = BANK[ids[0]]; return q0 ? q0.u : 'core'; }
+function getQ(id){
+  if (BANK[id]) return BANK[id];
+  if (GCACHE[id]) return GCACHE[id];
+  if (!isGen(id) || !GEN) return null;
+  var p = String(id).split('~'), t = p[1], d = +p[2], seed = +p[3], ty = TYPES[t];
+  if (!ty || !ty.g) return null;
+  var g = GEN.make(ty.g, seed, d); if (!g) return null;
+  var q = {id: id, s: ty.s, u: genUnit(t), lv: g.d === 3 ? 3 : 2, q: g.q, o: g.o, w: g.w, a: g.a, e: g.e, kind: '계산', chk: false, t: t, d: g.d, gen: 1};
+  GCACHE[id] = q; return q;
+}
+function genLevels(t){ var ty = TYPES[t]; return ty && ty.g && GEN && GEN.levels[ty.g] ? GEN.levels[ty.g] : []; }
+var SEEN = {}, RQ = {};
+function nearest(list, want){ var best = null; list.forEach(function(x){ want.forEach(function(w){ if (best === null || Math.abs(x - w) < Math.abs(best - w)) best = x; }); }); return best; }
+// 다음 문제: ① 안 푼 원본(선택 난이도) → ② 생성기(계산 유형) → ③ 원본 반복(보기 섞기)
+function nextQ(t, dset, exclude){
+  var ty = TYPES[t]; if (!ty) return null;
+  dset = (dset && dset.length) ? dset : [1, 2, 3];
+  var note = '';
+  var pool = ty.ids.filter(function(id){ return BANK[id] && dset.indexOf(BANK[id].d) >= 0 && id !== exclude; });
+  var unseen = pool.filter(function(id){ return !S.res[id] && !SEEN[id]; });
+  if (unseen.length){ var id = unseen[Math.floor(Math.random() * unseen.length)]; SEEN[id] = 1; return {q: BANK[id], note: ''}; }
+  var lv = genLevels(t);
+  if (lv.length){
+    var ok = lv.filter(function(x){ return dset.indexOf(x) >= 0; }), L;
+    if (ok.length) L = ok[Math.floor(Math.random() * ok.length)];
+    else { L = nearest(lv, dset); note = '이 유형은 ' + dset.map(function(x){ return DN[x]; }).join('·') + ' 난이도 생성 문제가 없어 가장 가까운 ‘' + DN[L] + '’로 만들었어요.'; }
+    for (var k = 0; k < 20; k++){ var gid = 'x~' + t + '~' + L + '~' + (1 + Math.floor(Math.random() * 2e9)); var q = getQ(gid); if (q) return {q: q, note: note}; }
+  }
+  if (!pool.length){ pool = ty.ids.filter(function(id){ return BANK[id] && id !== exclude; }); if (pool.length) note = '선택한 난이도의 문제가 이 유형에 없어 다른 난이도에서 골랐어요.'; }
+  if (!pool.length) pool = ty.ids.filter(function(id){ return BANK[id]; });
+  if (!pool.length) return null;
+  var key = t + '|' + dset.join('');
+  if (!RQ[key] || !RQ[key].length) RQ[key] = shuffle(pool);
+  var pid = RQ[key].shift(); if (pid === exclude && RQ[key].length) { RQ[key].push(pid); pid = RQ[key].shift(); }
+  return {q: shuffledCopy(BANK[pid]), note: note || '이 유형의 문제를 다 풀어서 보기 순서를 섞어 다시 내요.'};
+}
+function shuffledCopy(q){
+  var idx = shuffle([0, 1, 2, 3, 4].slice(0, q.o.length));
+  // 숫자 보기는 오름차순 유지(시험 형식)
+  var allNum = q.o.every(function(o){ return /^\s*[−\-+]?\d/.test(String(o).replace(/<[^>]+>/g, '')); });
+  if (allNum) idx = [0, 1, 2, 3, 4].slice(0, q.o.length);
+  var c = {}; Object.keys(q).forEach(function(k){ c[k] = q[k]; });
+  c.o = idx.map(function(i){ return q.o[i]; }); c.w = idx.map(function(i){ return q.w[i]; }); c.a = idx.indexOf(q.a); c.rep = 1;
+  return c;
+}
 function stars(n){ return '★★★'.slice(0, n) + '<span style="color:#ccc">' + '★★★'.slice(0, 3 - n) + '</span>'; }
 function unitName(q){ var u = UN[q.s + ':' + q.u]; return u || ''; }
 function subjName(q){ return (SUBJ[q.s] || {}).name || q.s; }
+function typeName(q){ return q.t && TYPES[q.t] ? TYPES[q.t].n : ''; }
+function dBadge(d){ return d ? '<span class="tag dif d' + d + '" title="난이도">' + DN[d] + '</span>' : ''; }
 // ---------- 문제 카드 ----------
-function qCard(q, n, mode){
-  var d = document.createElement('div'); d.className = 'q'; d.setAttribute('data-id', q.id);
-  var h = '<div class="qh"><span class="num">' + (n ? n + '.' : '') + '</span><span class="stars">' + stars(q.lv) + '</span>'
+// mode: undefined(연습) | 'exam'(모의고사 응시 중) ; opt: {stream: fn(next) 연속 모드, label}
+function qCard(q, n, mode, opt){
+  opt = opt || {};
+  var d = document.createElement('div'); d.className = 'q'; d.setAttribute('data-id', q.id); if (q.d) d.setAttribute('data-d', q.d);
+  var h = '<div class="qh"><span class="num">' + (n ? n + (typeof n === 'number' ? '.' : '') : '') + '</span>' + dBadge(q.d) + '<span class="stars">' + stars(q.lv) + '</span>'
     + '<span class="tag est">' + esc(subjName(q)) + (unitName(q) ? ' · ' + esc(unitName(q)) : '') + '</span>'
-    + (q.kind === '계산' ? '<span class="tag ok">계산</span>' : '') + (S.wrong[q.id] ? '<span class="tag" style="color:#c0392b;border-color:#c0392b">오답노트</span>' : '') + '</div>';
+    + (q.kind === '계산' ? '<span class="tag ok">계산</span>' : '') + (q.gen ? '<span class="tag gen">새 숫자</span>' : '') + (q.rep ? '<span class="tag">다시·보기 섞음</span>' : '')
+    + (S.wrong[q.id] ? '<span class="tag" style="color:#c0392b;border-color:#c0392b">오답노트</span>' : '') + (S.skip[q.id] && mode !== 'exam' ? '<span class="tag sk">건너뜀</span>' : '') + '</div>';
+  if (typeName(q)) h += '<div class="tname">유형: ' + esc(typeName(q)) + '</div>';
   h += '<div class="qt">' + q.q + '</div>';
   q.o.forEach(function(o, i){ h += '<button type="button" class="opt" data-i="' + i + '">' + CIRC[i] + ' ' + o + '</button>'; });
-  h += '<div class="diag" hidden></div>';
-  d.innerHTML = h;
+  if (mode !== 'exam' && !q.chk) h += '<div class="qbar"><button type="button" class="btn l pass">패스 (건너뛰기)</button><span class="note pmsg"></span></div>';
+  if (mode === 'exam') h += '<div class="qbar"><button type="button" class="btn l later">나중에 풀기 →</button></div>';
+  h += '<div class="diag" hidden></div><div class="xq"></div>';
+  d.innerHTML = h; d._q = q; d._opt = opt;
   if (mode !== 'exam'){
     $$('.opt', d).forEach(function(b){ b.addEventListener('click', function(){ answer(d, q, +b.getAttribute('data-i')); }); });
+    var ps = $('.pass', d); if (ps) ps.addEventListener('click', function(){ pass(d, q); });
   } else {
-    $$('.opt', d).forEach(function(b){ b.addEventListener('click', function(){ if (d.getAttribute('data-locked')) return; $$('.opt', d).forEach(function(x){ x.classList.remove('pick'); }); b.classList.add('pick'); d.setAttribute('data-pick', b.getAttribute('data-i')); }); });
+    $$('.opt', d).forEach(function(b){ b.addEventListener('click', function(){ if (d.getAttribute('data-locked')) return; $$('.opt', d).forEach(function(x){ x.classList.remove('pick'); }); b.classList.add('pick'); d.setAttribute('data-pick', b.getAttribute('data-i')); d.removeAttribute('data-later'); if (opt.onpick) opt.onpick(d); }); });
+    var lt = $('.later', d); lt.addEventListener('click', function(){ if (d.getAttribute('data-locked')) return; d.setAttribute('data-later', '1'); if (opt.onlater) opt.onlater(d); });
   }
   return d;
 }
-function reveal(d, q, pick){
+function pass(d, q){
+  if (d.getAttribute('data-done')) return;
+  S.skip[q.id] = Date.now(); save();
+  d.classList.add('skipped'); var m = $('.pmsg', d); if (m) m.textContent = '건너뛰었어요(오답 아님, 정답 비공개). ‘건너뛴 문제’에서 다시 풀 수 있어요.';
+  document.body.setAttribute('data-pass', q.id);
+  if (d._opt && d._opt.onpass) d._opt.onpass(d, q);
+}
+function reveal(d, q, pick, noExtra){
   $$('.opt', d).forEach(function(b, i){ b.disabled = true; if (i === q.a) b.classList.add('right'); else if (i === pick) b.classList.add('wrong'); });
+  var qb = $('.qbar', d); if (qb) qb.hidden = true;
   var ok = pick === q.a, dg = $('.diag', d);
-  var h = (pick == null ? '<span class="no">안 푼 문제</span>' : ok ? '<span class="ok">정답!</span>' : '<span class="no">오답</span> — 고른 답 ' + CIRC[pick]) + ' · 정답 <b>' + CIRC[q.a] + '</b>';
+  var h = (pick == null ? '<span class="no">안 푼 문제(오답 처리)</span>' : ok ? '<span class="ok">정답!</span>' : '<span class="no">오답</span> — 고른 답 ' + CIRC[pick]) + ' · 정답 <b>' + CIRC[q.a] + '</b>';
   h += '<p>' + q.e + '</p><div class="note"><b>보기별 해설</b></div>';
   q.o.forEach(function(o, i){ h += '<div class="why' + (i === q.a ? ' c' : '') + '">' + CIRC[i] + ' ' + (i === q.a ? '(정답) ' : '') + q.w[i] + '</div>'; });
   if (!ok) h += '<div class="saved">오답노트에 저장했어요. 두 번 연속 맞히면 자동으로 빠져요.</div>';
   dg.innerHTML = h; dg.hidden = false;
+  if (!noExtra && q.t) addExtra(d, q);
   return ok;
 }
-function answer(d, q, i){ if (d.getAttribute('data-done')) return; d.setAttribute('data-done', '1'); var ok = reveal(d, q, i); record(q.id, ok); }
+function answer(d, q, i){ if (d.getAttribute('data-done')) return; d.setAttribute('data-done', '1'); d.classList.remove('skipped'); var ok = reveal(d, q, i); record(q.id, ok); if (d._opt && d._opt.onanswer) d._opt.onanswer(d, q, ok); }
+// ---------- 추가문제 (동일 유형) ----------
+function avail(t, d){ var ty = TYPES[t]; if (!ty) return false; if (genLevels(t).indexOf(d) >= 0) return true; return ty.ids.some(function(id){ return BANK[id] && BANK[id].d === d; }); }
+function addExtra(d, q){
+  if ($('.xtra', d)) return;
+  var x = document.createElement('div'); x.className = 'xtra';
+  var cnt = TYPES[q.t] ? TYPES[q.t].ids.length : 0, gl = genLevels(q.t);
+  x.innerHTML = '<button type="button" class="btn o xs" data-x="same">추가문제 (동일 유형)</button>'
+    + (q.d > 1 && avail(q.t, q.d - 1) ? '<button type="button" class="btn l" data-x="easy">한 단계 쉽게 (' + DN[q.d - 1] + ')</button>' : '')
+    + (q.d < 3 && avail(q.t, q.d + 1) ? '<button type="button" class="btn l" data-x="hard">한 단계 어렵게 (' + DN[q.d + 1] + ')</button>' : '')
+    + '<div class="note">' + esc(TYPES[q.t] ? TYPES[q.t].n : '') + ' · ' + (gl.length ? '숫자를 바꾼 새 문제 무한 (' + gl.map(function(v){ return DN[v]; }).join('·') + ')' : '문제 ' + cnt + '개 순환(안 푼 것 먼저)') + ' · 지금 난이도 선택: ' + S.pref.diff.map(function(v){ return DN[v]; }).join('·') + '</div>';
+  $('.diag', d).appendChild(x);
+  $$('[data-x]', x).forEach(function(b){ b.addEventListener('click', function(){
+    var k = b.getAttribute('data-x'), ds = k === 'same' ? S.pref.diff.slice() : [k === 'easy' ? q.d - 1 : q.d + 1];
+    var r = nextQ(q.t, ds, q.id); if (!r) return;
+    if (d._opt && d._opt.stream){ d._opt.stream(r); return; }
+    var box = $('.xq', d), n = box.children.length + 1;
+    var c = qCard(r.q, '추가 ' + n, undefined, {});
+    if (r.note){ var nt = document.createElement('div'); nt.className = 'note xnote'; nt.textContent = r.note; c.insertBefore(nt, c.children[1]); }
+    box.appendChild(c); c.scrollIntoView({block: 'start'}); window.scrollBy(0, -70);
+    document.body.setAttribute('data-extra', JSON.stringify({from: q.id, to: r.q.id, t: q.t, d: r.q.d, k: k}));
+  }); });
+}
+function diffChips(onchange){
+  var w = document.createElement('div'); w.className = 'ctrl dchips';
+  w.innerHTML = '<span class="note">난이도</span>' + [1, 2, 3].map(function(v){ return '<button type="button" class="chip dif d' + v + (S.pref.diff.indexOf(v) >= 0 ? ' on' : '') + '" data-dv="' + v + '" aria-pressed="' + (S.pref.diff.indexOf(v) >= 0) + '">' + DN[v] + '</button>'; }).join('');
+  $$('[data-dv]', w).forEach(function(b){ b.onclick = function(){
+    var v = +b.getAttribute('data-dv'), i = S.pref.diff.indexOf(v);
+    if (i >= 0){ if (S.pref.diff.length === 1) return; S.pref.diff.splice(i, 1); } else { S.pref.diff.push(v); S.pref.diff.sort(); }
+    save(); $$('[data-dv]', w).forEach(function(x){ var on = S.pref.diff.indexOf(+x.getAttribute('data-dv')) >= 0; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on); });
+    $$('.dchips').forEach(function(o){ if (o !== w) $$('[data-dv]', o).forEach(function(x){ x.classList.toggle('on', S.pref.diff.indexOf(+x.getAttribute('data-dv')) >= 0); }); });
+    if (onchange) onchange();
+  }; });
+  return w;
+}
 // ---------- 문제 목록 (data-qs) ----------
 function mountList(root){
   var ids = (root.getAttribute('data-qs') || '').split(',').filter(function(x){ return BANK[x]; });
   var units = {}; ids.forEach(function(id){ var q = BANK[id]; units[q.u] = 1; });
-  var filt = 'all', star = 0, order = 'seq';
+  var filt = 'all', star = 0, order = 'seq', hasF = root.hasAttribute('data-filter');
   var bar = document.createElement('div'); bar.className = 'card';
-  if (root.hasAttribute('data-filter')){
+  if (hasF){
     var uh = '<div class="ctrl" style="margin-bottom:6px"><select class="uf"><option value="all">전체 단원 (' + ids.length + ')</option>';
     Object.keys(units).forEach(function(u){ var n = ids.filter(function(x){ return BANK[x].u === u; }).length; var q0 = BANK[ids.filter(function(x){ return BANK[x].u === u; })[0]]; uh += '<option value="' + u + '">' + esc(unitName(q0) || u) + ' (' + n + ')</option>'; });
-    uh += '</select></div><div class="ctrl"><button type="button" class="chip on" data-st="0">모두</button><button type="button" class="chip" data-st="3">★★★만</button><button type="button" class="chip" data-st="c">계산만</button><button type="button" class="chip" data-st="w">안 푼·틀린 것</button><button type="button" class="btn l sh">섞기</button></div><div class="note cnt"></div>';
+    uh += '</select></div><div class="ctrl sts"><button type="button" class="chip on" data-st="0">모두</button><button type="button" class="chip" data-st="3">★★★만</button><button type="button" class="chip" data-st="c">계산만</button><button type="button" class="chip" data-st="w">안 푼·틀린 것</button><button type="button" class="chip" data-st="s">건너뛴 문제</button><button type="button" class="btn l sh">섞기</button></div><div class="note cnt"></div>';
     bar.innerHTML = uh; root.appendChild(bar);
+    bar.insertBefore(diffChips(function(){ draw(); }), $('.cnt', bar));
   }
   var list = document.createElement('div'); root.appendChild(list);
   function draw(){
     var qs = ids.map(function(x){ return BANK[x]; }).filter(function(q){
       if (filt !== 'all' && q.u !== filt) return false;
+      if (hasF && !q.chk && S.pref.diff.indexOf(q.d) < 0) return false;
       if (star === '3' && q.lv < 3) return false;
       if (star === 'c' && q.kind !== '계산') return false;
       if (star === 'w' && S.res[q.id] && S.res[q.id].last === 1) return false;
+      if (star === 's' && !S.skip[q.id]) return false;
       return true; });
     if (order === 'rnd') qs = shuffle(qs);
     list.innerHTML = ''; qs.forEach(function(q, i){ list.appendChild(qCard(q, i + 1)); });
-    var c = $('.cnt', bar); if (c) c.textContent = qs.length + '문제 표시 중';
+    var c = $('.cnt', bar);
+    if (c){ var by = {1: 0, 2: 0, 3: 0}; qs.forEach(function(q){ by[q.d] = (by[q.d] || 0) + 1; });
+      c.textContent = qs.length + '문제 표시 중 (하 ' + by[1] + ' · 중 ' + by[2] + ' · 상 ' + by[3] + ')' + (star === 's' && !qs.length ? ' — 건너뛴 문제가 없어요.' : ''); }
   }
-  if (root.hasAttribute('data-filter')){
+  if (hasF){
     $('.uf', bar).onchange = function(){ filt = this.value; draw(); };
-    $$('.chip', bar).forEach(function(c){ c.onclick = function(){ $$('.chip', bar).forEach(function(x){ x.classList.remove('on'); }); c.classList.add('on'); star = c.getAttribute('data-st'); draw(); }; });
+    $$('.sts .chip', bar).forEach(function(c){ c.onclick = function(){ $$('.sts .chip', bar).forEach(function(x){ x.classList.remove('on'); }); c.classList.add('on'); star = c.getAttribute('data-st'); draw(); }; });
     $('.sh', bar).onclick = function(){ order = 'rnd'; draw(); };
     var hm = location.hash.match(/u=(\w+)/); if (hm && units[hm[1]]){ filt = hm[1]; $('.uf', bar).value = filt; }
   }
   draw();
 }
 // ---------- 모의고사 ----------
-function pickMock(spec){
+var MIXES = {basic: {name: '기본', w: {1: 0.4, 2: 0.5, 3: 0.1}}, mixed: {name: '혼합', w: {1: 0.2, 2: 0.5, 3: 0.3}}, hard: {name: '심화', w: {1: 0, 2: 0.5, 3: 0.5}}};
+function genGeoQ(d){
+  var ts = Object.keys(TYPES).filter(function(t){ return TYPES[t].s === 'geo' && genLevels(t).indexOf(d) >= 0; });
+  for (var k = 0; k < 30 && ts.length; k++){ var t = ts[Math.floor(Math.random() * ts.length)]; var q = getQ('x~' + t + '~' + d + '~' + (1 + Math.floor(Math.random() * 2e9))); if (q) return q; }
+  return null;
+}
+function pickMock(spec, mix){
   var pool = Object.keys(BANK).map(function(k){ return BANK[k]; }).filter(function(q){ return !q.chk; });
-  var out = [];
-  Object.keys(spec.mix).forEach(function(s){ out = out.concat(shuffle(pool.filter(function(q){ return q.s === s; })).slice(0, spec.mix[s])); });
-  return out;
+  var out = [], gen = 0;
+  Object.keys(spec.mix).forEach(function(s){
+    var n = spec.mix[s], sp = pool.filter(function(q){ return q.s === s; });
+    if (mix && MIXES[mix] && s === 'geo'){
+      var W = MIXES[mix].w, want = {1: Math.round(n * W[1]), 3: Math.round(n * W[3])}; want[2] = n - want[1] - want[3];
+      [1, 2, 3].forEach(function(d){ var got = shuffle(sp.filter(function(q){ return q.d === d; })).slice(0, want[d]); out = out.concat(got);
+        for (var i = got.length; i < want[d]; i++){ var g = genGeoQ(d); if (g){ out.push(g); gen++; } } });
+    } else out = out.concat(shuffle(sp).slice(0, n));
+  });
+  out.gen = gen; return out;
 }
 function mountMock(root){
   var modes = D.mocks || [];
   var h = '<div class="card"><h2 style="margin-top:.3em">모의고사 고르기</h2>';
+  h += '<div class="mixsel"><b>기하광학 모의고사 난이도 구성</b><div class="ctrl">' + Object.keys(MIXES).map(function(k, i){ var W = MIXES[k].w; return '<label class="chip' + (i ? '' : ' on') + '"><input type="radio" name="mix" value="' + k + '"' + (i ? '' : ' checked') + '> ' + MIXES[k].name + ' <span class="note">하' + Math.round(W[1] * 100) + '·중' + Math.round(W[2] * 100) + '·상' + Math.round(W[3] * 100) + '%</span></label>'; }).join('') + '</div><p class="note">부족한 난이도는 숫자를 바꾼 생성 문제로 채워요. 전 과목 혼합 모의고사는 난이도 필터 없이 무작위예요.</p></div>';
   modes.forEach(function(m, i){ h += '<button type="button" class="bigcta ' + (i ? 'b' : '') + '" data-m="' + i + '" style="width:100%;text-align:left;border:0">' + esc(m.name) + '<small>' + esc(m.desc) + '</small></button>'; });
-  h += '<p class="note">시간이 끝나면 자동으로 채점돼요. 틀린 문제는 오답노트에 저장돼요. 실제 시험 속도: 1교시 85문항 75분(문항당 약 53초).</p></div><div class="mk"></div>';
+  h += '<p class="note">시간이 끝나면 자동으로 채점돼요. 모르는 문제는 「나중에 풀기」로 넘기고 위 번호판에서 돌아올 수 있어요. 끝까지 안 고른 문제는 오답으로 채점돼요. 틀린 문제는 오답노트에 저장돼요.</p></div><div class="mk"></div>';
   root.innerHTML = h;
+  $$('.mixsel input', root).forEach(function(r){ r.onchange = function(){ $$('.mixsel label', root).forEach(function(l){ l.classList.toggle('on', $('input', l).checked); }); }; });
   var box = $('.mk', root), timer = null;
-  $$('[data-m]', root).forEach(function(b){ b.onclick = function(){ start(modes[+b.getAttribute('data-m')]); }; });
-  function start(m){
-    var qs = pickMock(m); if (timer) clearInterval(timer);
+  $$('[data-m]', root).forEach(function(b){ b.onclick = function(){ var m = modes[+b.getAttribute('data-m')]; var onlyGeo = Object.keys(m.mix).length === 1 && m.mix.geo; var mx = onlyGeo ? ($('.mixsel input:checked', root) || {}).value : null; start(m, mx); }; });
+  function start(m, mix){
+    var qs = pickMock(m, mix); if (timer) clearInterval(timer);
     var end = Date.now() + m.min * 60000, sub = false;
-    box.innerHTML = '<div class="timer ok"></div><p class="note">' + esc(m.name) + ' · ' + qs.length + '문항 · ' + m.min + '분. 답을 고른 뒤 맨 아래 「제출」을 누르세요.</p><div class="ql"></div><button type="button" class="btn o submit" style="width:100%">제출하고 채점</button><div class="result"></div>';
-    var ql = $('.ql', box); qs.forEach(function(q, i){ ql.appendChild(qCard(q, i + 1, 'exam')); });
+    var dc = {1: 0, 2: 0, 3: 0}; qs.forEach(function(q){ dc[q.d] = (dc[q.d] || 0) + 1; });
+    box.innerHTML = '<div class="timer ok"></div><div class="nav" aria-label="문항 번호판"></div><p class="note">' + esc(m.name) + (mix ? ' · 난이도 ' + MIXES[mix].name : '') + ' · ' + qs.length + '문항(하 ' + dc[1] + ' · 중 ' + dc[2] + ' · 상 ' + dc[3] + (qs.gen ? ', 생성 ' + qs.gen : '') + ') · ' + m.min + '분. 번호판: 파랑=고름, 주황=나중에, 회색=안 고름.</p><div class="ql"></div><button type="button" class="btn o submit" style="width:100%">제출하고 채점</button><div class="result"></div>';
+    var ql = $('.ql', box), nav = $('.nav', box);
+    nav.innerHTML = qs.map(function(q, i){ return '<button type="button" data-n="' + i + '">' + (i + 1) + '</button>'; }).join('');
+    var cnt = {a: 0, l: 0};
+    function navUp(){ cnt = {a: 0, l: 0}; $$('.q', ql).forEach(function(d, i){ var b = nav.children[i]; b.className = d.getAttribute('data-pick') != null ? 'a' : d.getAttribute('data-later') ? 'l' : ''; if (b.className) cnt[b.className]++; }); if (!sub) tick(); }
+    function goTo(i){ var c = $$('.q', ql)[i]; if (c){ c.scrollIntoView({block: 'start'}); window.scrollBy(0, -110); } }
+    qs.forEach(function(q, i){ ql.appendChild(qCard(q, i + 1, 'exam', {onpick: navUp, onlater: function(d){ navUp(); var all = $$('.q', ql), j = all.indexOf(d);
+      for (var k = 1; k <= all.length; k++){ var c = all[(j + k) % all.length]; if (c.getAttribute('data-pick') == null && !c.getAttribute('data-later')){ goTo((j + k) % all.length); return; } } goTo(Math.min(j + 1, all.length - 1)); }})); });
+    $$('button', nav).forEach(function(b){ b.onclick = function(){ goTo(+b.getAttribute('data-n')); }; });
     var tm = $('.timer', box);
+    tm.onclick = function(){ if (!sub){ nav.scrollIntoView({block: 'start'}); } };
     function tick(){ var left = Math.max(0, end - Date.now()); var mm = Math.floor(left / 60000), ss = Math.floor(left % 60000 / 1000);
-      tm.textContent = '남은 시간 ' + mm + ':' + (ss < 10 ? '0' : '') + ss; tm.className = 'timer' + (left > 120000 ? ' ok' : ''); tm.setAttribute('data-left', Math.round(left / 1000));
+      tm.innerHTML = '남은 시간 ' + mm + ':' + (ss < 10 ? '0' : '') + ss + '<span class="ts">고름 ' + cnt.a + ' · 나중에 ' + cnt.l + ' · 남음 ' + (qs.length - cnt.a) + ' — 눌러서 번호판</span>'; tm.className = 'timer' + (left > 120000 ? ' ok' : ''); tm.setAttribute('data-left', Math.round(left / 1000));
       if (left <= 0 && !sub){ finish(true); } }
     function finish(auto){
       if (sub) return; sub = true; clearInterval(timer); timer = null;
-      var right = 0, by = {};
-      $$('.q', ql).forEach(function(d, i){ var q = qs[i]; d.setAttribute('data-locked', '1'); var p = d.getAttribute('data-pick'); p = p == null ? null : +p;
-        var ok = reveal(d, q, p); if (ok) right++; record(q.id, ok);
+      var right = 0, by = {}, bd = {1: [0, 0], 2: [0, 0], 3: [0, 0]}, un = 0;
+      $$('.q', ql).forEach(function(d, i){ var q = qs[i]; d.setAttribute('data-locked', '1'); var p = d.getAttribute('data-pick'); p = p == null ? null : +p; if (p == null) un++;
+        var ok = reveal(d, q, p); if (ok) right++; record(q.id, ok); bd[q.d][1]++; if (ok) bd[q.d][0]++;
         var k = subjName(q) + (q.s === 'geo' ? ' · ' + unitName(q) : ''); by[k] = by[k] || [0, 0]; by[k][1]++; if (ok) by[k][0]++; });
       var pct = Math.round(right / qs.length * 100);
       var h = '<div class="card"><h2 style="margin-top:.3em">' + (auto ? '시간 종료! ' : '') + '결과: ' + right + ' / ' + qs.length + ' (' + pct + '%)</h2>';
-      h += '<p>' + (pct >= 60 ? '합격선(60%) 이상이에요. 틀린 문제만 오답노트에서 다시 풀어요.' : '합격선 60%까지 ' + (Math.ceil(qs.length * 0.6) - right) + '문제 더 필요해요. 아래 해설을 먼저 읽어요.') + '</p>';
+      h += '<p>' + (pct >= 60 ? '합격선(60%) 이상이에요. 틀린 문제만 오답노트에서 다시 풀어요.' : '합격선 60%까지 ' + (Math.ceil(qs.length * 0.6) - right) + '문제 더 필요해요. 아래 해설을 먼저 읽어요.') + (un ? ' 안 고른 ' + un + '문제는 오답 처리했어요.' : '') + '</p>';
+      h += '<p class="note">난이도별: ' + [1, 2, 3].map(function(d){ return DN[d] + ' ' + bd[d][0] + '/' + bd[d][1]; }).join(' · ') + ' — 해설 아래 「추가문제」로 같은 유형을 더 풀 수 있어요.</p>';
       h += '<div class="tblw"><table class="tbl"><tr><th>영역</th><th>맞힘</th></tr>';
       Object.keys(by).forEach(function(k){ h += '<tr><td>' + esc(k) + '</td><td>' + by[k][0] + ' / ' + by[k][1] + '</td></tr>'; });
       h += '</table></div><a class="btn o" data-l="wrong.html" href="wrong.html">오답노트 열기</a></div>';
-      var res = $('.result', box); res.innerHTML = h; $('.submit', box).hidden = true; tm.textContent = '채점 완료 ' + right + '/' + qs.length;
-      S.mocks.push({t: Date.now(), name: m.name, r: right, n: qs.length}); save();
+      var res = $('.result', box); res.innerHTML = h; $('.submit', box).hidden = true; nav.hidden = true; tm.textContent = '채점 완료 ' + right + '/' + qs.length;
+      S.mocks.push({t: Date.now(), name: m.name + (mix ? ' (' + MIXES[mix].name + ')' : ''), r: right, n: qs.length}); save();
       res.scrollIntoView();
-      document.body.setAttribute('data-mock', JSON.stringify({r: right, n: qs.length, auto: !!auto}));
+      document.body.setAttribute('data-mock', JSON.stringify({r: right, n: qs.length, auto: !!auto, un: un}));
     }
     $('.submit', box).onclick = function(){ var un = $$('.q', ql).filter(function(d){ return d.getAttribute('data-pick') == null; }).length;
-      if (un && !window.confirm('안 푼 문제가 ' + un + '개 있어요. 제출할까요?')) return; finish(false); };
+      if (un && !window.confirm('안 고른 문제가 ' + un + '개 있어요(오답 처리). 제출할까요?')) return; finish(false); };
     tick(); timer = setInterval(tick, 1000);
-    window.TT_MOCK = {finish: finish, setEnd: function(t){ end = t; tick(); }, qs: qs};
+    window.TT_MOCK = {finish: finish, setEnd: function(t){ end = t; tick(); }, qs: qs, mix: mix || null};
     box.scrollIntoView();
   }
 }
 // ---------- 오답노트 ----------
 function mountWrong(root){
   function draw(){
-    var ids = Object.keys(S.wrong).filter(function(id){ return BANK[id]; }).sort(function(a, b){ return (S.wrong[b].n - S.wrong[a].n) || (S.wrong[b].t - S.wrong[a].t); });
-    var h = '<div class="card"><b>저장된 오답 ' + ids.length + '문제</b><p class="note">다시 풀어서 <b>두 번 연속</b> 맞히면 자동으로 빠져요. 이 기록은 이 휴대폰(브라우저)에만 저장돼요.</p>'
-      + '<button type="button" class="btn o rnd">섞어서 다시 풀기</button><button type="button" class="btn l clr">전부 지우기</button></div><div class="wl"></div>';
+    var ids = Object.keys(S.wrong).filter(function(id){ return getQ(id); }).sort(function(a, b){ return (S.wrong[b].n - S.wrong[a].n) || (S.wrong[b].t - S.wrong[a].t); });
+    var sk = Object.keys(S.skip).filter(function(id){ return getQ(id); });
+    var h = '<div class="card"><b>저장된 오답 ' + ids.length + '문제</b><p class="note">다시 풀어서 <b>두 번 연속</b> 맞히면 자동으로 빠져요. 맞힌 뒤 「추가문제」로 같은 유형을 더 풀 수 있어요. 이 기록은 이 휴대폰(브라우저)에만 저장돼요.</p>'
+      + '<button type="button" class="btn o rnd">섞어서 다시 풀기</button><button type="button" class="btn l skb">건너뛴 문제 ' + sk.length + '개</button><button type="button" class="btn l clr">전부 지우기</button></div><div class="wl"></div>';
     root.innerHTML = h;
     var wl = $('.wl', root);
-    if (!ids.length) wl.innerHTML = '<div class="card">아직 틀린 문제가 없어요. <a data-l="geo-quiz.html" href="geo-quiz.html">기하광학 예상문제</a>부터 풀어 보세요.</div>';
-    function show(list){ wl.innerHTML = ''; list.forEach(function(id, i){ var c = qCard(BANK[id], i + 1); var t = document.createElement('div'); t.className = 'note'; t.textContent = '틀린 횟수 ' + S.wrong[id].n + ' · 연속 정답 ' + (S.wrong[id].ok || 0) + '/2'; c.insertBefore(t, c.children[1]); wl.appendChild(c); }); }
+    function show(list, skip){ wl.innerHTML = ''; list.forEach(function(id, i){ var c = qCard(getQ(id), i + 1); if (!skip){ var t = document.createElement('div'); t.className = 'note'; t.textContent = '틀린 횟수 ' + S.wrong[id].n + ' · 연속 정답 ' + (S.wrong[id].ok || 0) + '/2'; c.insertBefore(t, c.children[1]); } wl.appendChild(c); });
+      if (!list.length) wl.innerHTML = skip ? '<div class="card">건너뛴 문제가 없어요.</div>' : '<div class="card">아직 틀린 문제가 없어요. <a data-l="geo-quiz.html" href="geo-quiz.html">기하광학 예상문제</a>나 <a href="practice.html">유형별 연습</a>부터 풀어 보세요.</div>'; }
     show(ids);
     $('.rnd', root).onclick = function(){ show(shuffle(ids)); };
+    $('.skb', root).onclick = function(){ show(sk, 1); };
     $('.clr', root).onclick = function(){ if (window.confirm('오답노트를 모두 지울까요?')){ S.wrong = {}; save(); draw(); } };
   }
   draw();
+}
+// ---------- 유형별 연습 ----------
+function mountPractice(root){
+  var order = (TB.order || Object.keys(TYPES)).filter(function(t){ return TYPES[t]; });
+  var subs = []; order.forEach(function(t){ if (subs.indexOf(TYPES[t].s) < 0) subs.push(TYPES[t].s); });
+  function pct(o){ var n = o ? o.r + o.w : 0; return n ? Math.round(o.r / n * 100) + '% (' + n + ')' : '—'; }
+  function list(){
+    var hm = location.hash.match(/s=(\w+)/), only = hm ? hm[1] : null;
+    var h = '<div class="card"><div class="ctrl"><a class="chip' + (only ? '' : ' on') + '" href="#s=">전체</a>' + subs.map(function(s){ return '<a class="chip' + (only === s ? ' on' : '') + '" href="#s=' + s + '">' + esc((SUBJ[s] || {}).name || s) + '</a>'; }).join('') + '</div>';
+    var sk = Object.keys(S.skip).filter(function(id){ return getQ(id); }).length;
+    h += '<p class="note">내 기록은 유형별 정답률(푼 수). <button type="button" class="btn l skl">건너뛴 문제 ' + sk + '개 다시 보기</button></p></div>';
+    subs.filter(function(s){ return !only || s === only; }).forEach(function(s){
+      h += '<h2>' + esc((SUBJ[s] || {}).name || s) + '</h2><div class="tlist">';
+      order.filter(function(t){ return TYPES[t].s === s; }).forEach(function(t){
+        var ty = TYPES[t], gl = genLevels(t), ds = {1: 0, 2: 0, 3: 0};
+        ty.ids.forEach(function(id){ if (BANK[id]) ds[BANK[id].d]++; });
+        h += '<button type="button" class="trow" data-t="' + t + '"><b>' + esc(ty.n) + '</b><span class="note">문제 ' + ty.ids.length + '개 (하' + ds[1] + '·중' + ds[2] + '·상' + ds[3] + ')' + (gl.length ? ' <span class="tag gen">새 숫자 무한 ' + gl.map(function(v){ return DN[v]; }).join('·') + '</span>' : '') + ' · 내 기록 ' + pct(S.types[t]) + '</span></button>';
+      });
+      h += '</div>';
+    });
+    root.innerHTML = h;
+    $$('[data-t]', root).forEach(function(b){ b.onclick = function(){ run(b.getAttribute('data-t')); }; });
+    $('.skl', root).onclick = function(){ skipped(); };
+  }
+  function skipped(){
+    var ids = Object.keys(S.skip).filter(function(id){ return getQ(id); });
+    root.innerHTML = '<div class="card"><button type="button" class="btn l back">← 유형 목록</button> <b>건너뛴 문제 ' + ids.length + '개</b><p class="note">맞히거나 틀리면 목록에서 빠져요.</p></div><div class="sl"></div>';
+    var sl = $('.sl', root); ids.forEach(function(id, i){ sl.appendChild(qCard(getQ(id), i + 1)); });
+    if (!ids.length) sl.innerHTML = '<div class="card">건너뛴 문제가 없어요.</div>';
+    $('.back', root).onclick = function(){ list(); window.scrollTo(0, 0); };
+  }
+  function run(t){
+    var ty = TYPES[t], sc = {r: 0, n: 0, p: 0}, cur = null, num = 0;
+    root.innerHTML = '<div class="card ptop"><button type="button" class="btn l back">← 유형 목록</button><h2 style="margin:.3em 0">' + esc(ty.n) + '</h2><div class="score"></div><div class="pdc"></div></div><div class="pq"></div>';
+    $('.pdc', root).appendChild(diffChips(function(){}));
+    var pq = $('.pq', root), scEl = $('.score', root);
+    function upd(){ scEl.innerHTML = '이번 연습: <b>' + sc.r + ' / ' + sc.n + '</b>' + (sc.n ? ' (' + Math.round(sc.r / sc.n * 100) + '%)' : '') + (sc.p ? ' · 패스 ' + sc.p : '') + ' · 누적 ' + pct(S.types[t]); document.body.setAttribute('data-practice', JSON.stringify({t: t, r: sc.r, n: sc.n, p: sc.p, cur: cur && cur.id, d: cur && cur.d})); }
+    function show(r){
+      if (!r){ pq.innerHTML = '<div class="card">문제를 만들 수 없어요.</div>'; return; }
+      cur = r.q; num++; pq.innerHTML = '';
+      var c = qCard(r.q, num, undefined, {stream: show, onanswer: function(d, q, ok){ sc.n++; if (ok) sc.r++; upd(); }, onpass: function(){ sc.p++; upd(); show(nextQ(t, S.pref.diff.slice(), cur.id)); }});
+      if (r.note){ var nt = document.createElement('div'); nt.className = 'note xnote'; nt.textContent = r.note; c.insertBefore(nt, c.children[1]); }
+      pq.appendChild(c); upd(); var top = $('.ptop', root); if (top){ top.scrollIntoView({block: 'start'}); window.scrollBy(0, -100); }
+    }
+    $('.back', root).onclick = function(){ list(); window.scrollTo(0, 0); };
+    show(nextQ(t, S.pref.diff.slice()));
+  }
+  list();
+  window.addEventListener('hashchange', function(){ var m = location.hash.match(/t=(\w+)/); if (m && TYPES[m[1]]) run(m[1]); else list(); });
+  var m0 = location.hash.match(/t=(\w+)/); if (m0 && TYPES[m0[1]]) run(m0[1]);
+  window.TT_PRACTICE = {run: run, list: list};
 }
 // ---------- 홈: D-day, 계획 ----------
 function dday(){
@@ -319,6 +551,12 @@ function mountHome(){
     var ids = Object.keys(S.res), r = 0, n = 0; ids.forEach(function(k){ if (BANK[k] || true){ r += S.res[k].r; n += S.res[k].r + S.res[k].w; } });
     var done = Object.keys(S.plan).filter(function(k){ return S.plan[k]; }).length;
     st.innerHTML = '<div><b>' + ids.length + '</b>푼 문제</div><div><b>' + (n ? Math.round(r / n * 100) : 0) + '%</b>정답률</div><div><b>' + Object.keys(S.wrong).length + '</b>오답노트</div>';
+    var bd = {1: [0, 0], 2: [0, 0], 3: [0, 0]};
+    ids.forEach(function(k){ var q = BANK[k]; if (!q || q.chk || !bd[q.d]) return; bd[q.d][0] += S.res[k].r; bd[q.d][1] += S.res[k].r + S.res[k].w; });
+    Object.keys(S.dgen).forEach(function(d){ if (bd[d]){ bd[d][0] += S.dgen[d].r; bd[d][1] += S.dgen[d].r + S.dgen[d].w; } });
+    var dh = '<div class="dstat">' + [1, 2, 3].map(function(d){ var x = bd[d]; return '<div>' + dBadge(+d) + ' <b>' + (x[1] ? Math.round(x[0] / x[1] * 100) + '%' : '—') + '</b><span class="note">' + x[1] + '회</span></div>'; }).join('') + '</div><p class="note" style="text-align:center;margin:2px 0 0">난이도별 정답률 (추가·생성 문제 포함)</p>';
+    st.insertAdjacentHTML('afterend', ''); var old = $('#dstatw'); if (old) old.remove();
+    var w = document.createElement('div'); w.id = 'dstatw'; w.innerHTML = dh; st.parentNode.insertBefore(w, st.nextSibling);
     var pd = $('#plandone'); if (pd) pd.textContent = done;
   }
   stat();
@@ -335,19 +573,24 @@ function mountAsk(){
 function qa(){
   if (location.hash.indexOf('qa') < 0) return;
   var W = document.documentElement.clientWidth, over = [];
-  $$('body *').forEach(function(el){ var r = el.getBoundingClientRect(); if (r.width > 0 && (r.right > W + 1 || r.left < -1) && !el.closest('.tblw') && !el.closest('svg') && !el.closest('nav.tabs') && getComputedStyle(el).position !== 'fixed') over.push(el.tagName + '.' + el.className); });
-  var b = $('.q .opt'), clicked = 'none';
-  if (b && !$('#mockapp')){ b.click(); var d = b.closest('.q').querySelector('.diag'); clicked = d && !d.hidden ? 'ok' : 'fail'; }
-  document.body.setAttribute('data-qa', JSON.stringify({w: W, sw: document.documentElement.scrollWidth, over: over.slice(0, 10), click: clicked, qn: $$('.q').length}));
+  $$('body *').forEach(function(el){ var r = el.getBoundingClientRect(); if (r.width > 0 && (r.right > W + 1 || r.left < -1) && !el.closest('.tblw') && !el.closest('svg') && !el.closest('nav.tabs') && !el.closest('.ctrl') && getComputedStyle(el).position !== 'fixed') over.push(el.tagName + '.' + el.className); });
+  var b = $('.q .opt'), clicked = 'none', extra = 'none';
+  if (b && !$('#mockapp')){ b.click(); var qd = b.closest('.q'), d = qd.querySelector('.diag'); clicked = d && !d.hidden ? 'ok' : 'fail';
+    var xb = qd.querySelector('[data-x="same"]');
+    if (xb){ var before = $$('.q').length; xb.click(); extra = ($$('.q').length > before || (window.TT_PRACTICE && document.body.getAttribute('data-practice'))) ? 'ok' : 'fail'; }
+    else if (qd._q && qd._q.t) extra = 'fail'; }
+  document.body.setAttribute('data-qa', JSON.stringify({w: W, sw: document.documentElement.scrollWidth, over: over.slice(0, 10), click: clicked, extra: extra, qn: $$('.q').length}));
 }
+window.TT_API = {getQ: getQ, nextQ: nextQ, S: S, TYPES: TYPES};
 document.addEventListener('DOMContentLoaded', function(){
   var on = $('nav.tabs a.on'); if (on) on.parentNode.scrollLeft = Math.max(0, on.offsetLeft - 60);
   $$('[data-qs]').forEach(mountList);
   var m = $('#mockapp'); if (m) mountMock(m);
   var w = $('#wrongapp'); if (w) mountWrong(w);
+  var p = $('#practiceapp'); if (p) mountPractice(p);
   if (D.page === 'home') mountHome();
   mountAsk();
-  if (location.hash && location.hash.indexOf('=') < 0 && location.hash !== '#qa'){ var el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) setTimeout(function(){ el.scrollIntoView(); }, 60); }
+  if (location.hash && location.hash.indexOf('=') < 0 && location.hash !== '#qa' && location.hash !== '#all'){ var el = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (el) setTimeout(function(){ el.scrollIntoView(); }, 60); }
   setTimeout(qa, 300);
 });
 })();
